@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-11-28 12:43:53",
+  "generated_at": "2026-11-28 22:23:31",
   "news": [
     {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source": "Hacker News",
-      "time": "2026-11-24 18:10",
-      "score": 167,
-      "comments": 19
+      "time": "2026-11-28 20:07",
+      "score": 164,
+      "comments": 119
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
       "source": "Hacker News",
-      "time": "2026-11-28 11:57",
-      "score": 6,
-      "comments": 1
-    },
-    {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "source": "Hacker News",
-      "time": "2026-11-25 15:16",
-      "score": 467,
-      "comments": 297
+      "time": "2026-11-28 21:47",
+      "score": 11,
+      "comments": 4
     }
   ]
 }
