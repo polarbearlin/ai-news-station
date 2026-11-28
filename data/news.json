@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-11-28 02:29:59",
+  "generated_at": "2026-11-28 12:43:53",
   "news": [
+    {
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "source": "Hacker News",
+      "time": "2026-11-24 18:10",
+      "score": 167,
+      "comments": 19
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "time": "2026-11-28 11:57",
+      "score": 6,
+      "comments": 1
+    },
     {
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
       "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
       "source": "Hacker News",
       "time": "2026-11-25 15:16",
-      "score": 331,
-      "comments": 206
+      "score": 467,
+      "comments": 297
     }
   ]
 }
