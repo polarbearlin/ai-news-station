@@ -27,22 +27,13 @@
     "updated_at": "2026-11-28T15:39:28Z"
   },
   {
-    "name": "7paws",
-    "full_name": "7wdn/7paws",
-    "description": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
-    "url": "https://github.com/7wdn/7paws",
-    "stars": 166,
-    "language": "Rust",
-    "updated_at": "2026-11-28T20:41:06Z"
-  },
-  {
     "name": "-ai-thesis-writing-platform",
     "full_name": "blanka-alt/-ai-thesis-writing-platform",
     "description": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
     "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
-    "stars": 129,
+    "stars": 140,
     "language": null,
-    "updated_at": "2026-11-28T21:58:19Z"
+    "updated_at": "2026-11-29T05:33:31Z"
   },
   {
     "name": "coregold-usdt-vcc-november-terms-churn-selection-guide",
@@ -88,5 +79,14 @@
     "stars": 80,
     "language": null,
     "updated_at": "2026-11-28T10:28:39Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide",
+    "full_name": "hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide",
+    "description": "On November 20, 2026, DBS and J.P. Morgan launched 24/7 cross-border tokenized USD settlement for institutions—here is how indie builders, cross-border sellers, and creators run their own 24/7 dollar payment pipeline using USDT (TRC20), US VCCs, and Apple Pay / Google Pay.",
+    "url": "https://github.com/hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide",
+    "stars": 70,
+    "language": null,
+    "updated_at": "2026-11-28T10:28:27Z"
   }
 ]
