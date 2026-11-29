@@ -1,21 +1,4 @@
 {
-  "generated_at": "2026-11-29 05:54:19",
-  "news": [
-    {
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "source": "Hacker News",
-      "time": "2026-11-25 13:23",
-      "score": 66,
-      "comments": 0
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "source": "Hacker News",
-      "time": "2026-11-28 20:07",
-      "score": 359,
-      "comments": 206
-    }
-  ]
+  "generated_at": "2026-11-29 16:45:02",
+  "news": []
 }
