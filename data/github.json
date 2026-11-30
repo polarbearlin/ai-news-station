@@ -4,9 +4,18 @@
     "full_name": "thebodytheory01-commits/final-round-ai-desktop",
     "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
     "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
-    "stars": 211,
+    "stars": 212,
     "language": "HTML",
-    "updated_at": "2026-11-29T15:11:33Z"
+    "updated_at": "2026-11-30T12:41:23Z"
+  },
+  {
+    "name": "ai-limit-pc-trainer",
+    "full_name": "bracketclojure8141/ai-limit-pc-trainer",
+    "description": "AI Limit — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.1.3).",
+    "url": "https://github.com/bracketclojure8141/ai-limit-pc-trainer",
+    "stars": 212,
+    "language": "Python",
+    "updated_at": "2026-11-30T10:14:48Z"
   },
   {
     "name": "interview-copilot",
@@ -31,62 +40,53 @@
     "full_name": "blanka-alt/-ai-thesis-writing-platform",
     "description": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
     "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
-    "stars": 163,
+    "stars": 181,
     "language": null,
-    "updated_at": "2026-11-30T01:36:00Z"
+    "updated_at": "2026-11-30T14:53:51Z"
   },
   {
     "name": "luminar-neo-ai",
     "full_name": "stackplus577/luminar-neo-ai",
     "description": "Luminar Neo Ai: AI photo editor for Windows 10/11, with sky replacement, portrait retouching, layer-based compositing and generative fill for hobbyist and enthusiast photographers.",
     "url": "https://github.com/stackplus577/luminar-neo-ai",
-    "stars": 91,
+    "stars": 132,
     "language": "Rust",
-    "updated_at": "2026-11-30T00:49:46Z"
+    "updated_at": "2026-11-30T14:36:47Z"
   },
   {
     "name": "coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
     "full_name": "tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
     "description": "11 月 23 日 a16z 领投机器人基础模型公司 Embo 1.1 亿美元种子轮，具身智能与空间仿真开发全线提速——聊聊开发者在拉取海外数据集、订阅仿真软件和云开发套件时，如何用 CoreGold 虚拟卡 摆脱跨境支付障碍。",
     "url": "https://github.com/tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
-    "stars": 68,
+    "stars": 85,
     "language": null,
-    "updated_at": "2026-11-28T10:28:38Z"
+    "updated_at": "2026-11-30T10:48:12Z"
   },
   {
     "name": "coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
     "full_name": "blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
     "description": "11 月 23 日 RAND 兰德智库发布的 AI 自动化替代人工测算引发全网热议，“一人公司（One-Person Company）”正借助 AI 爆发——聊聊超级个体和自由职业者如何用 CoreGold 虚拟卡 一个人搞定全球订阅、应用商店与跨境收付。",
     "url": "https://github.com/blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
-    "stars": 67,
+    "stars": 83,
     "language": null,
-    "updated_at": "2026-11-28T10:28:50Z"
+    "updated_at": "2026-11-30T10:48:04Z"
   },
   {
     "name": "coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide",
     "full_name": "jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide",
     "description": "网络安全巨头 CrowdStrike 刚刚宣布收购 Zscaler 全面整合零信任架构——安全圈都在讲“默认不信任、最小权限隔离”，跨境电商和多账号运营团队怎么用 CoreGold 虚拟卡 搭建防关联、防连坐的零信任支付体系？",
     "url": "https://github.com/jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide",
-    "stars": 65,
+    "stars": 81,
     "language": null,
-    "updated_at": "2026-11-28T10:28:35Z"
+    "updated_at": "2026-11-30T10:47:46Z"
   },
   {
     "name": "-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
     "full_name": "fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
     "description": "Following November 2026 announcements around industry-specific agentic platforms like IBM and Microsoft's Imagine Enterprise, builders adapting vertical AI tools need straightforward payment setup for testing, extensions, and global services.",
     "url": "https://github.com/fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
-    "stars": 59,
+    "stars": 76,
     "language": null,
-    "updated_at": "2026-11-28T10:28:52Z"
-  },
-  {
-    "name": "Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership",
-    "full_name": "beombeim-alt/Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership",
-    "description": "Workday just completed its acquisition of agentic identity platform C1.ai on November 23, 2026—highlighting why clear identity and ownership boundaries matter just as much on the payment side when teams manage AI tools and software seats.",
-    "url": "https://github.com/beombeim-alt/Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership",
-    "stars": 58,
-    "language": null,
-    "updated_at": "2026-11-28T10:30:12Z"
+    "updated_at": "2026-11-30T10:47:42Z"
   }
 ]
