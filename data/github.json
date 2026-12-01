@@ -1,5 +1,50 @@
 [
   {
+    "name": "gemma-3-local-ai-win64",
+    "full_name": "chunkbuffer/gemma-3-local-ai-win64",
+    "description": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
+    "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+    "stars": 619,
+    "language": "Python",
+    "updated_at": "2026-11-30T22:50:14Z"
+  },
+  {
+    "name": "gpt-sovits-local-ai-x64",
+    "full_name": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+    "description": "GPT-SoVITS, GPT-SoVITS Download Free Windows x64, GPT-SoVITS Pro Portable Setup Studio Edition, Gpt Sovits Local AI",
+    "url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+    "stars": 300,
+    "language": "Python",
+    "updated_at": "2026-11-30T22:50:10Z"
+  },
+  {
+    "name": "kohya-ss-gui-local-ai-win64",
+    "full_name": "herongcc/kohya-ss-gui-local-ai-win64",
+    "description": "Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 CUDA Download, Kohya SS Gui Local AI",
+    "url": "https://github.com/herongcc/kohya-ss-gui-local-ai-win64",
+    "stars": 254,
+    "language": "Python",
+    "updated_at": "2026-11-30T22:21:24Z"
+  },
+  {
+    "name": "roop-unleashed-local-ai-x64",
+    "full_name": "Kirkh805/roop-unleashed-local-ai-x64",
+    "description": "Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI WebUI FP8 CUDA Download, Roop Unleashed Local AI",
+    "url": "https://github.com/Kirkh805/roop-unleashed-local-ai-x64",
+    "stars": 246,
+    "language": "Python",
+    "updated_at": "2026-11-30T22:50:10Z"
+  },
+  {
+    "name": "uvr5-local-ai",
+    "full_name": "screedelta61/uvr5-local-ai",
+    "description": "UVR5, UVR5 Download Free Windows x64, UVR5 Pro Portable Setup Studio Edition, Uvr5 Local AI",
+    "url": "https://github.com/screedelta61/uvr5-local-ai",
+    "stars": 228,
+    "language": "Python",
+    "updated_at": "2026-11-30T22:28:18Z"
+  },
+  {
     "name": "final-round-ai-desktop",
     "full_name": "thebodytheory01-commits/final-round-ai-desktop",
     "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
@@ -7,15 +52,6 @@
     "stars": 212,
     "language": "HTML",
     "updated_at": "2026-11-30T12:41:23Z"
-  },
-  {
-    "name": "ai-limit-pc-trainer",
-    "full_name": "bracketclojure8141/ai-limit-pc-trainer",
-    "description": "AI Limit — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.1.3).",
-    "url": "https://github.com/bracketclojure8141/ai-limit-pc-trainer",
-    "stars": 212,
-    "language": "Python",
-    "updated_at": "2026-11-30T10:14:48Z"
   },
   {
     "name": "interview-copilot",
@@ -40,53 +76,17 @@
     "full_name": "blanka-alt/-ai-thesis-writing-platform",
     "description": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
     "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
-    "stars": 181,
+    "stars": 195,
     "language": null,
-    "updated_at": "2026-11-30T14:53:51Z"
+    "updated_at": "2026-12-01T05:33:11Z"
   },
   {
-    "name": "luminar-neo-ai",
-    "full_name": "stackplus577/luminar-neo-ai",
-    "description": "Luminar Neo Ai: AI photo editor for Windows 10/11, with sky replacement, portrait retouching, layer-based compositing and generative fill for hobbyist and enthusiast photographers.",
-    "url": "https://github.com/stackplus577/luminar-neo-ai",
-    "stars": 132,
-    "language": "Rust",
-    "updated_at": "2026-11-30T14:36:47Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
-    "full_name": "tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
-    "description": "11 月 23 日 a16z 领投机器人基础模型公司 Embo 1.1 亿美元种子轮，具身智能与空间仿真开发全线提速——聊聊开发者在拉取海外数据集、订阅仿真软件和云开发套件时，如何用 CoreGold 虚拟卡 摆脱跨境支付障碍。",
-    "url": "https://github.com/tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
-    "stars": 85,
-    "language": null,
-    "updated_at": "2026-11-30T10:48:12Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
-    "full_name": "blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
-    "description": "11 月 23 日 RAND 兰德智库发布的 AI 自动化替代人工测算引发全网热议，“一人公司（One-Person Company）”正借助 AI 爆发——聊聊超级个体和自由职业者如何用 CoreGold 虚拟卡 一个人搞定全球订阅、应用商店与跨境收付。",
-    "url": "https://github.com/blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
-    "stars": 83,
-    "language": null,
-    "updated_at": "2026-11-30T10:48:04Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide",
-    "full_name": "jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide",
-    "description": "网络安全巨头 CrowdStrike 刚刚宣布收购 Zscaler 全面整合零信任架构——安全圈都在讲“默认不信任、最小权限隔离”，跨境电商和多账号运营团队怎么用 CoreGold 虚拟卡 搭建防关联、防连坐的零信任支付体系？",
-    "url": "https://github.com/jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide",
-    "stars": 81,
-    "language": null,
-    "updated_at": "2026-11-30T10:47:46Z"
-  },
-  {
-    "name": "-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
-    "full_name": "fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
-    "description": "Following November 2026 announcements around industry-specific agentic platforms like IBM and Microsoft's Imagine Enterprise, builders adapting vertical AI tools need straightforward payment setup for testing, extensions, and global services.",
-    "url": "https://github.com/fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
-    "stars": 76,
-    "language": null,
-    "updated_at": "2026-11-30T10:47:42Z"
+    "name": "triposr-3d-local-ai",
+    "full_name": "adrianw72/triposr-3d-local-ai",
+    "description": "TripoSR 3D, TripoSR 3D Download Free Windows x64, TripoSR 3D Pro Portable Setup Studio Edition, Triposr 3D Local AI",
+    "url": "https://github.com/adrianw72/triposr-3d-local-ai",
+    "stars": 195,
+    "language": "Python",
+    "updated_at": "2026-11-30T22:21:42Z"
   }
 ]
