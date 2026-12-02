@@ -1,92 +1,92 @@
 [
   {
-    "name": "gemma-3-local-ai-win64",
-    "full_name": "chunkbuffer/gemma-3-local-ai-win64",
-    "description": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
-    "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
-    "stars": 619,
-    "language": "Python",
-    "updated_at": "2026-11-30T22:50:14Z"
-  },
-  {
     "name": "gpt-sovits-local-ai-x64",
     "full_name": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
     "description": "GPT-SoVITS, GPT-SoVITS Download Free Windows x64, GPT-SoVITS Pro Portable Setup Studio Edition, Gpt Sovits Local AI",
     "url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
-    "stars": 300,
+    "stars": 295,
     "language": "Python",
-    "updated_at": "2026-11-30T22:50:10Z"
+    "updated_at": "2026-12-01T19:20:59Z"
   },
   {
     "name": "kohya-ss-gui-local-ai-win64",
     "full_name": "herongcc/kohya-ss-gui-local-ai-win64",
     "description": "Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 CUDA Download, Kohya SS Gui Local AI",
     "url": "https://github.com/herongcc/kohya-ss-gui-local-ai-win64",
-    "stars": 254,
+    "stars": 252,
     "language": "Python",
-    "updated_at": "2026-11-30T22:21:24Z"
+    "updated_at": "2026-12-01T19:20:31Z"
   },
   {
     "name": "roop-unleashed-local-ai-x64",
     "full_name": "Kirkh805/roop-unleashed-local-ai-x64",
     "description": "Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI WebUI FP8 CUDA Download, Roop Unleashed Local AI",
     "url": "https://github.com/Kirkh805/roop-unleashed-local-ai-x64",
-    "stars": 246,
+    "stars": 244,
     "language": "Python",
-    "updated_at": "2026-11-30T22:50:10Z"
+    "updated_at": "2026-12-01T19:02:06Z"
+  },
+  {
+    "name": "gonzalomo-sdxl-workflows-local-ai",
+    "full_name": "petrelfuse/gonzalomo-sdxl-workflows-local-ai",
+    "description": "GonzaLomo SDXL Workflows, GonzaLomo SDXL Workflows Download Free Windows x64, GonzaLomo SDXL Workflows Pro Portable Studio Setup, Gonzalomo Sdxl Workflows Local AI",
+    "url": "https://github.com/petrelfuse/gonzalomo-sdxl-workflows-local-ai",
+    "stars": 224,
+    "language": "Python",
+    "updated_at": "2026-12-01T20:15:03Z"
   },
   {
     "name": "uvr5-local-ai",
     "full_name": "screedelta61/uvr5-local-ai",
     "description": "UVR5, UVR5 Download Free Windows x64, UVR5 Pro Portable Setup Studio Edition, Uvr5 Local AI",
     "url": "https://github.com/screedelta61/uvr5-local-ai",
-    "stars": 228,
+    "stars": 224,
     "language": "Python",
-    "updated_at": "2026-11-30T22:28:18Z"
+    "updated_at": "2026-12-01T19:21:16Z"
   },
   {
-    "name": "final-round-ai-desktop",
-    "full_name": "thebodytheory01-commits/final-round-ai-desktop",
-    "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
-    "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
-    "stars": 212,
-    "language": "HTML",
-    "updated_at": "2026-11-30T12:41:23Z"
+    "name": "flux-local-ai",
+    "full_name": "lintel195/flux-local-ai",
+    "description": "Flux, Flux Download Free Windows x64, Flux Pro Portable Studio Setup, Flux Local AI",
+    "url": "https://github.com/lintel195/flux-local-ai",
+    "stars": 220,
+    "language": "Python",
+    "updated_at": "2026-12-01T20:15:01Z"
   },
   {
-    "name": "interview-copilot",
-    "full_name": "Birubhai1964/interview-copilot",
-    "description": "Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career",
-    "url": "https://github.com/Birubhai1964/interview-copilot",
-    "stars": 211,
-    "language": "HTML",
-    "updated_at": "2026-11-28T15:38:43Z"
-  },
-  {
-    "name": "ai-visual-prompt-cookbook",
-    "full_name": "SenpaiSpide664/ai-visual-prompt-cookbook",
-    "description": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
-    "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
-    "stars": 208,
-    "language": "HTML",
-    "updated_at": "2026-11-28T15:39:28Z"
-  },
-  {
-    "name": "-ai-thesis-writing-platform",
-    "full_name": "blanka-alt/-ai-thesis-writing-platform",
-    "description": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
-    "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
-    "stars": 195,
-    "language": null,
-    "updated_at": "2026-12-01T05:33:11Z"
+    "name": "cherry-studio-llm-local-ai",
+    "full_name": "vistagrove86/cherry-studio-llm-local-ai",
+    "description": "Cherry LLM, Cherry LLM Download Free Windows x64, Cherry LLM Pro Portable Studio Setup, Cherry Llm Local AI",
+    "url": "https://github.com/vistagrove86/cherry-studio-llm-local-ai",
+    "stars": 197,
+    "language": "Python",
+    "updated_at": "2026-12-01T20:14:54Z"
   },
   {
     "name": "triposr-3d-local-ai",
     "full_name": "adrianw72/triposr-3d-local-ai",
     "description": "TripoSR 3D, TripoSR 3D Download Free Windows x64, TripoSR 3D Pro Portable Setup Studio Edition, Triposr 3D Local AI",
     "url": "https://github.com/adrianw72/triposr-3d-local-ai",
-    "stars": 195,
+    "stars": 193,
     "language": "Python",
-    "updated_at": "2026-11-30T22:21:42Z"
+    "updated_at": "2026-12-01T19:02:24Z"
+  },
+  {
+    "name": "aider-ai-coding-pro-reset-x64",
+    "full_name": "ganderwalnut81/aider-ai-coding-pro-reset-x64",
+    "description": "Aider AI Coding, Aider AI Coding Download Free Windows x64, Aider AI Coding Pro Portable Setup Studio Edition, Aider AI Coding Reset",
+    "url": "https://github.com/ganderwalnut81/aider-ai-coding-pro-reset-x64",
+    "stars": 193,
+    "language": "Python",
+    "updated_at": "2026-12-01T19:20:57Z"
+  },
+  {
+    "name": "stability-matrix-local-ai",
+    "full_name": "sMccullough30/stability-matrix-local-ai",
+    "description": "Stability Matrix, Stability Matrix Download Free Windows x64, Stability Matrix Pro Portable Studio Setup, Stability Matrix Local AI",
+    "url": "https://github.com/sMccullough30/stability-matrix-local-ai",
+    "stars": 190,
+    "language": "Python",
+    "updated_at": "2026-12-01T20:15:01Z"
   }
 ]
