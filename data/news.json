@@ -1,37 +1,21 @@
 {
-  "generated_at": "2026-12-04 07:32:57",
+  "generated_at": "2026-12-04 16:40:22",
   "news": [
     {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
-      "time": "2026-12-04 00:55",
-      "score": 453,
-      "comments": 243
+      "time": "2026-12-04 16:00",
+      "score": 61,
+      "comments": 22
     },
     {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "source": "Hacker News",
-      "time": "2026-12-03 20:30",
-      "score": 297,
-      "comments": 61
-    },
-    {
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Hacker News",
-      "time": "2026-12-03 17:20",
-      "score": 816,
-      "comments": 273
-    },
-    {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News",
-      "time": "2026-12-03 18:29",
-      "score": 400,
-      "comments": 69
+      "time": "2026-12-04 13:35",
+      "score": 332,
+      "comments": 158
     }
   ]
 }
