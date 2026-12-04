@@ -1,21 +1,37 @@
 {
-  "generated_at": "2026-12-03 09:51:25",
+  "generated_at": "2026-12-04 07:32:57",
   "news": [
     {
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News",
-      "time": "2026-12-03 08:18",
-      "score": 46,
-      "comments": 14
+      "time": "2026-12-04 00:55",
+      "score": 453,
+      "comments": 243
     },
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "source": "Hacker News",
-      "time": "2026-12-02 21:26",
-      "score": 795,
-      "comments": 174
+      "time": "2026-12-03 20:30",
+      "score": 297,
+      "comments": 61
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Hacker News",
+      "time": "2026-12-03 17:20",
+      "score": 816,
+      "comments": 273
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Hacker News",
+      "time": "2026-12-03 18:29",
+      "score": 400,
+      "comments": 69
     }
   ]
 }
