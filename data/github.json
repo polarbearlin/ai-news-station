@@ -4,27 +4,45 @@
     "full_name": "pihedy/laravel-cobol",
     "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
     "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 214,
+    "stars": 218,
     "language": "COBOL",
-    "updated_at": "2026-12-05T01:02:31Z"
+    "updated_at": "2026-12-05T12:29:07Z"
   },
   {
     "name": "Upscayl",
     "full_name": "BarrierPupa58/Upscayl",
     "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
     "url": "https://github.com/BarrierPupa58/Upscayl",
-    "stars": 213,
+    "stars": 212,
     "language": null,
-    "updated_at": "2026-12-04T08:09:51Z"
+    "updated_at": "2026-12-05T05:53:42Z"
   },
   {
     "name": "ComfyUI",
     "full_name": "PrivateInverter/ComfyUI",
     "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
     "url": "https://github.com/PrivateInverter/ComfyUI",
-    "stars": 213,
+    "stars": 212,
     "language": null,
-    "updated_at": "2026-12-04T08:09:50Z"
+    "updated_at": "2026-12-05T05:53:41Z"
+  },
+  {
+    "name": "ai-crypto-signals",
+    "full_name": "Oiltheexemplify/ai-crypto-signals",
+    "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+    "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+    "stars": 180,
+    "language": null,
+    "updated_at": "2026-12-05T12:36:19Z"
+  },
+  {
+    "name": "ai-image-upscaler",
+    "full_name": "Onyxoacolander/ai-image-upscaler",
+    "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+    "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+    "stars": 178,
+    "language": null,
+    "updated_at": "2026-12-05T07:21:03Z"
   },
   {
     "name": "ai-video-editor-api",
@@ -58,9 +76,9 @@
     "full_name": "gracelungu/cosprite",
     "description": "Cooperative sprite making with AI",
     "url": "https://github.com/gracelungu/cosprite",
-    "stars": 102,
+    "stars": 103,
     "language": "TypeScript",
-    "updated_at": "2026-12-05T01:17:36Z"
+    "updated_at": "2026-12-05T08:01:39Z"
   },
   {
     "name": "coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
@@ -70,23 +88,5 @@
     "stars": 68,
     "language": null,
     "updated_at": "2026-12-04T11:04:41Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide",
-    "full_name": "adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide",
-    "description": "最近开发者圈热议借助大模型优化计算脚本与榨取机房闲置算力——跑高强度计算或自动化任务时，怎么用 CoreGold 虚拟卡 控制资金上限、防止账单失控？",
-    "url": "https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide",
-    "stars": 67,
-    "language": null,
-    "updated_at": "2026-12-04T11:05:25Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide",
-    "full_name": "sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide",
-    "description": "Sakana AI 宣布成立防务业务部门 Sakana Defense，主权与高安全要求 AI 成为新热点——在日常使用数字工具和支付卡时，怎么守住“信息安全与资金边界”？",
-    "url": "https://github.com/sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide",
-    "stars": 63,
-    "language": null,
-    "updated_at": "2026-12-04T11:03:45Z"
   }
 ]
