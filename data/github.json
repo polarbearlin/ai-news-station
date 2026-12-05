@@ -4,9 +4,9 @@
     "full_name": "pihedy/laravel-cobol",
     "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
     "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 218,
+    "stars": 220,
     "language": "COBOL",
-    "updated_at": "2026-12-05T12:29:07Z"
+    "updated_at": "2026-12-05T15:08:18Z"
   },
   {
     "name": "Upscayl",
@@ -45,6 +45,15 @@
     "updated_at": "2026-12-05T07:21:03Z"
   },
   {
+    "name": "ai-site-cloner",
+    "full_name": "ammarkassabli/ai-site-cloner",
+    "description": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
+    "url": "https://github.com/ammarkassabli/ai-site-cloner",
+    "stars": 121,
+    "language": "HTML",
+    "updated_at": "2026-12-05T18:19:20Z"
+  },
+  {
     "name": "ai-video-editor-api",
     "full_name": "moveroot7-code/ai-video-editor-api",
     "description": "AI Video Editor API: Code-First Cloud Editing, Automated Trimming, Subtitles, Scalable Processing",
@@ -54,22 +63,13 @@
     "updated_at": "2026-12-05T00:16:51Z"
   },
   {
-    "name": "ai-site-cloner",
-    "full_name": "ammarkassabli/ai-site-cloner",
-    "description": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
-    "url": "https://github.com/ammarkassabli/ai-site-cloner",
-    "stars": 120,
-    "language": "HTML",
-    "updated_at": "2026-12-05T00:17:26Z"
-  },
-  {
     "name": "openfang-auto-clip",
     "full_name": "B3D-Makers/openfang-auto-clip",
     "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
     "url": "https://github.com/B3D-Makers/openfang-auto-clip",
-    "stars": 119,
+    "stars": 120,
     "language": "HTML",
-    "updated_at": "2026-12-05T00:19:20Z"
+    "updated_at": "2026-12-05T16:34:08Z"
   },
   {
     "name": "cosprite",

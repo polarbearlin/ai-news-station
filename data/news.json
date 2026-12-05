@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-12-05 12:58:17",
+  "generated_at": "2026-12-05 22:36:26",
   "news": [
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
-      "time": "2026-12-05 00:32",
-      "score": 661,
-      "comments": 323
+      "time": "2026-12-05 17:22",
+      "score": 718,
+      "comments": 551
     },
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
       "source": "Hacker News",
-      "time": "2026-12-04 16:00",
-      "score": 925,
-      "comments": 630
-    },
-    {
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-      "source": "Hacker News",
-      "time": "2026-12-05 10:43",
-      "score": 89,
-      "comments": 33
+      "time": "2026-12-05 21:20",
+      "score": 64,
+      "comments": 15
     }
   ]
 }
