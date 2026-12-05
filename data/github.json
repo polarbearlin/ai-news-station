@@ -1,5 +1,14 @@
 [
   {
+    "name": "laravel-cobol",
+    "full_name": "pihedy/laravel-cobol",
+    "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "stars": 214,
+    "language": "COBOL",
+    "updated_at": "2026-12-05T01:02:31Z"
+  },
+  {
     "name": "Upscayl",
     "full_name": "BarrierPupa58/Upscayl",
     "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
@@ -18,75 +27,66 @@
     "updated_at": "2026-12-04T08:09:50Z"
   },
   {
+    "name": "ai-video-editor-api",
+    "full_name": "moveroot7-code/ai-video-editor-api",
+    "description": "AI Video Editor API: Code-First Cloud Editing, Automated Trimming, Subtitles, Scalable Processing",
+    "url": "https://github.com/moveroot7-code/ai-video-editor-api",
+    "stars": 120,
+    "language": "HTML",
+    "updated_at": "2026-12-05T00:16:51Z"
+  },
+  {
+    "name": "ai-site-cloner",
+    "full_name": "ammarkassabli/ai-site-cloner",
+    "description": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
+    "url": "https://github.com/ammarkassabli/ai-site-cloner",
+    "stars": 120,
+    "language": "HTML",
+    "updated_at": "2026-12-05T00:17:26Z"
+  },
+  {
+    "name": "openfang-auto-clip",
+    "full_name": "B3D-Makers/openfang-auto-clip",
+    "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
+    "url": "https://github.com/B3D-Makers/openfang-auto-clip",
+    "stars": 119,
+    "language": "HTML",
+    "updated_at": "2026-12-05T00:19:20Z"
+  },
+  {
     "name": "cosprite",
     "full_name": "gracelungu/cosprite",
     "description": "Cooperative sprite making with AI",
     "url": "https://github.com/gracelungu/cosprite",
-    "stars": 96,
+    "stars": 102,
     "language": "TypeScript",
-    "updated_at": "2026-12-04T14:12:26Z"
+    "updated_at": "2026-12-05T01:17:36Z"
   },
   {
-    "name": "operator-clipper",
-    "full_name": "theoperatorlogs/operator-clipper",
-    "description": "Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts.",
-    "url": "https://github.com/theoperatorlogs/operator-clipper",
-    "stars": 88,
-    "language": "Python",
-    "updated_at": "2026-12-04T14:17:08Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide",
-    "full_name": "bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide",
-    "description": " 11 月 26 日最新威胁情报披露云端与浏览器生态正遭遇新一轮 LLMjacking（大模型 API 额度劫持盗刷）及 250+ 恶意扩展攻击——一旦浏览器缓存或环境里的支付卡被窃取怎么办？聊聊开发者的防盗刷与快速止损配置。",
-    "url": "https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide",
-    "stars": 84,
+    "name": "coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
+    "full_name": "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
+    "description": "英国皇家学会紧急召集千余名数学家探讨 AI 冲击、Lean 辅助证明与高强度科研工具链持续升温——重度开发者和研究者在订阅海外模型与计算工具时，怎么用 CoreGold 虚拟卡 避免莫名其妙的拒付和账单混乱？",
+    "url": "https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
+    "stars": 68,
     "language": null,
-    "updated_at": "2026-12-04T11:21:01Z"
+    "updated_at": "2026-12-04T11:04:41Z"
   },
   {
-    "name": "coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide",
-    "full_name": "ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide",
-    "description": " 11 月 27 日麦肯锡最新报告指出，随着 AI 账单暴涨，企业正全面引入用量上限与自动化熔断机制——聊聊普通团队和开发者怎么用 CoreGold 虚拟卡 的余额与冻结机制搭建零延迟的“物理成本熔断器”。",
-    "url": "https://github.com/ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide",
-    "stars": 83,
+    "name": "coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide",
+    "full_name": "adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide",
+    "description": "最近开发者圈热议借助大模型优化计算脚本与榨取机房闲置算力——跑高强度计算或自动化任务时，怎么用 CoreGold 虚拟卡 控制资金上限、防止账单失控？",
+    "url": "https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide",
+    "stars": 67,
     "language": null,
-    "updated_at": "2026-12-04T11:03:35Z"
+    "updated_at": "2026-12-04T11:05:25Z"
   },
   {
-    "name": "coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide",
-    "full_name": "abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide",
-    "description": "11 月 26 日至 28 日 AI Journey 国际大会聚焦“迈向智能体经济”，同日 SpaceX 获批推进轨道 AI 数据中心——全球数字协作与智能体服务全面提速，聊聊普通个人与小团队怎么用 CoreGold 虚拟卡 接入全球数字经济。",
-    "url": "https://github.com/abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide",
-    "stars": 82,
+    "name": "coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide",
+    "full_name": "sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide",
+    "description": "Sakana AI 宣布成立防务业务部门 Sakana Defense，主权与高安全要求 AI 成为新热点——在日常使用数字工具和支付卡时，怎么守住“信息安全与资金边界”？",
+    "url": "https://github.com/sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide",
+    "stars": 63,
     "language": null,
-    "updated_at": "2026-12-04T11:03:17Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide",
-    "full_name": "kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide",
-    "description": "11 月 26 日亚马逊与 Meta 围绕 AI 购物智能体访问权限展开博弈，同日三大 AI 引擎“实时购物带货”实测出炉——聊聊 AI 导购新趋势下，跨境买家与独立站卖家怎么用 CoreGold 虚拟卡 打通顺滑结账与海外采购。  Markdown",
-    "url": "https://github.com/kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide",
-    "stars": 82,
-    "language": null,
-    "updated_at": "2026-12-04T11:01:00Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-agentic-economy-borderless-rails-guide",
-    "full_name": "petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide",
-    "description": "With AI Journey 2026 (Nov 26–28) spotlighting the transition toward the Agentic Economy alongside SpaceX's orbital AI data center approval, independent builders worldwide rely on borderless USDT-to-card rails to access global AI tools.",
-    "url": "https://github.com/petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide",
-    "stars": 73,
-    "language": null,
-    "updated_at": "2026-12-04T11:00:54Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide",
-    "full_name": "bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide",
-    "description": "With Amazon and Meta discussing AI shopping agent access on November 26, 2026 alongside new live-shopping AI search benchmarks, cross-border sellers and buyers need reliable US BIN cards and mobile wallets for smooth checkouts.",
-    "url": "https://github.com/bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide",
-    "stars": 72,
-    "language": null,
-    "updated_at": "2026-12-04T11:04:55Z"
+    "updated_at": "2026-12-04T11:03:45Z"
   }
 ]
