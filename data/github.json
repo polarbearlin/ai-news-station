@@ -4,45 +4,45 @@
     "full_name": "pihedy/laravel-cobol",
     "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
     "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 223,
+    "stars": 225,
     "language": "COBOL",
-    "updated_at": "2026-12-06T05:12:39Z"
+    "updated_at": "2026-12-06T15:29:06Z"
   },
   {
     "name": "Upscayl",
     "full_name": "BarrierPupa58/Upscayl",
     "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
     "url": "https://github.com/BarrierPupa58/Upscayl",
-    "stars": 212,
+    "stars": 209,
     "language": null,
-    "updated_at": "2026-12-05T05:53:42Z"
+    "updated_at": "2026-12-06T14:53:26Z"
   },
   {
     "name": "ComfyUI",
     "full_name": "PrivateInverter/ComfyUI",
     "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
     "url": "https://github.com/PrivateInverter/ComfyUI",
-    "stars": 212,
+    "stars": 209,
     "language": null,
-    "updated_at": "2026-12-05T05:53:41Z"
+    "updated_at": "2026-12-06T14:53:26Z"
   },
   {
     "name": "ai-crypto-signals",
     "full_name": "Oiltheexemplify/ai-crypto-signals",
     "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
     "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-    "stars": 180,
+    "stars": 177,
     "language": null,
-    "updated_at": "2026-12-05T12:36:19Z"
+    "updated_at": "2026-12-06T14:53:27Z"
   },
   {
     "name": "ai-image-upscaler",
     "full_name": "Onyxoacolander/ai-image-upscaler",
     "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
     "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-    "stars": 179,
+    "stars": 176,
     "language": null,
-    "updated_at": "2026-12-05T22:46:58Z"
+    "updated_at": "2026-12-06T14:53:27Z"
   },
   {
     "name": "ai-site-cloner",
@@ -72,21 +72,21 @@
     "updated_at": "2026-12-05T16:34:08Z"
   },
   {
+    "name": "MRNote",
+    "full_name": "mrnote-ai/MRNote",
+    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "url": "https://github.com/mrnote-ai/MRNote",
+    "stars": 103,
+    "language": "TypeScript",
+    "updated_at": "2026-12-06T16:47:17Z"
+  },
+  {
     "name": "QuireAi",
     "full_name": "jwuthri-cloud/QuireAi",
     "description": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
     "url": "https://github.com/jwuthri-cloud/QuireAi",
-    "stars": 92,
+    "stars": 91,
     "language": "Python",
-    "updated_at": "2026-12-06T01:36:53Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
-    "full_name": "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
-    "description": "英国皇家学会紧急召集千余名数学家探讨 AI 冲击、Lean 辅助证明与高强度科研工具链持续升温——重度开发者和研究者在订阅海外模型与计算工具时，怎么用 CoreGold 虚拟卡 避免莫名其妙的拒付和账单混乱？",
-    "url": "https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
-    "stars": 68,
-    "language": null,
-    "updated_at": "2026-12-04T11:04:41Z"
+    "updated_at": "2026-12-06T13:14:47Z"
   }
 ]
