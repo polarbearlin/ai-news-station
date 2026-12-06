@@ -1,21 +1,37 @@
 {
-  "generated_at": "2026-12-05 22:36:26",
+  "generated_at": "2026-12-06 06:04:17",
   "news": [
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "time": "2026-12-06 04:03",
+      "score": 97,
+      "comments": 22
+    },
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "time": "2026-12-05 17:22",
-      "score": 718,
-      "comments": 551
+      "score": 1032,
+      "comments": 708
     },
     {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "source": "Hacker News",
-      "time": "2026-12-05 21:20",
-      "score": 64,
-      "comments": 15
+      "time": "2026-12-06 02:14",
+      "score": 71,
+      "comments": 23
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "time": "2026-12-06 02:30",
+      "score": 46,
+      "comments": 2
     }
   ]
 }

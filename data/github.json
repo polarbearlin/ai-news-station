@@ -4,9 +4,9 @@
     "full_name": "pihedy/laravel-cobol",
     "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
     "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 220,
+    "stars": 223,
     "language": "COBOL",
-    "updated_at": "2026-12-05T15:08:18Z"
+    "updated_at": "2026-12-06T05:12:39Z"
   },
   {
     "name": "Upscayl",
@@ -40,9 +40,9 @@
     "full_name": "Onyxoacolander/ai-image-upscaler",
     "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
     "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-    "stars": 178,
+    "stars": 179,
     "language": null,
-    "updated_at": "2026-12-05T07:21:03Z"
+    "updated_at": "2026-12-05T22:46:58Z"
   },
   {
     "name": "ai-site-cloner",
@@ -72,13 +72,13 @@
     "updated_at": "2026-12-05T16:34:08Z"
   },
   {
-    "name": "cosprite",
-    "full_name": "gracelungu/cosprite",
-    "description": "Cooperative sprite making with AI",
-    "url": "https://github.com/gracelungu/cosprite",
-    "stars": 103,
-    "language": "TypeScript",
-    "updated_at": "2026-12-05T08:01:39Z"
+    "name": "QuireAi",
+    "full_name": "jwuthri-cloud/QuireAi",
+    "description": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
+    "url": "https://github.com/jwuthri-cloud/QuireAi",
+    "stars": 92,
+    "language": "Python",
+    "updated_at": "2026-12-06T01:36:53Z"
   },
   {
     "name": "coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
