@@ -1,21 +1,4 @@
 {
-  "generated_at": "2026-12-07 01:45:21",
-  "news": [
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "source": "Hacker News",
-      "time": "2026-12-06 20:29",
-      "score": 103,
-      "comments": 84
-    },
-    {
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "Hacker News",
-      "time": "2026-12-06 13:36",
-      "score": 731,
-      "comments": 283
-    }
-  ]
+  "generated_at": "2026-12-07 14:44:30",
+  "news": []
 }

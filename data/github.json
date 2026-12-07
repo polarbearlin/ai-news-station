@@ -1,66 +1,84 @@
 [
   {
-    "name": "laravel-cobol",
-    "full_name": "pihedy/laravel-cobol",
-    "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
-    "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 226,
-    "language": "COBOL",
-    "updated_at": "2026-12-06T22:27:52Z"
-  },
-  {
-    "name": "Upscayl",
-    "full_name": "BarrierPupa58/Upscayl",
-    "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
-    "url": "https://github.com/BarrierPupa58/Upscayl",
-    "stars": 208,
-    "language": null,
-    "updated_at": "2026-12-06T17:35:27Z"
-  },
-  {
-    "name": "ComfyUI",
-    "full_name": "PrivateInverter/ComfyUI",
-    "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
-    "url": "https://github.com/PrivateInverter/ComfyUI",
-    "stars": 208,
-    "language": null,
-    "updated_at": "2026-12-06T17:35:27Z"
-  },
-  {
-    "name": "ai-crypto-signals",
-    "full_name": "Oiltheexemplify/ai-crypto-signals",
-    "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-    "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-    "stars": 177,
-    "language": null,
-    "updated_at": "2026-12-06T14:53:27Z"
-  },
-  {
-    "name": "ai-image-upscaler",
-    "full_name": "Onyxoacolander/ai-image-upscaler",
-    "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
-    "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-    "stars": 176,
-    "language": null,
-    "updated_at": "2026-12-06T14:53:27Z"
+    "name": "AI-Xue",
+    "full_name": "aporiafox/AI-Xue",
+    "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "stars": 279,
+    "language": "Typst",
+    "updated_at": "2026-12-07T14:43:46Z"
   },
   {
     "name": "MRNote",
     "full_name": "mrnote-ai/MRNote",
     "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 175,
+    "stars": 247,
     "language": "TypeScript",
-    "updated_at": "2026-12-07T01:44:51Z"
+    "updated_at": "2026-12-07T14:43:24Z"
   },
   {
     "name": "pawn",
     "full_name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 119,
+    "stars": 241,
     "language": "Python",
-    "updated_at": "2026-12-07T01:37:22Z"
+    "updated_at": "2026-12-07T14:29:09Z"
+  },
+  {
+    "name": "laravel-cobol",
+    "full_name": "pihedy/laravel-cobol",
+    "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "stars": 229,
+    "language": "COBOL",
+    "updated_at": "2026-12-07T11:29:56Z"
+  },
+  {
+    "name": "Upscayl",
+    "full_name": "BarrierPupa58/Upscayl",
+    "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
+    "url": "https://github.com/BarrierPupa58/Upscayl",
+    "stars": 206,
+    "language": null,
+    "updated_at": "2026-12-07T13:42:32Z"
+  },
+  {
+    "name": "ComfyUI",
+    "full_name": "PrivateInverter/ComfyUI",
+    "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+    "url": "https://github.com/PrivateInverter/ComfyUI",
+    "stars": 206,
+    "language": null,
+    "updated_at": "2026-12-07T13:42:32Z"
+  },
+  {
+    "name": "ai-crypto-signals",
+    "full_name": "Oiltheexemplify/ai-crypto-signals",
+    "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+    "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+    "stars": 176,
+    "language": null,
+    "updated_at": "2026-12-07T13:00:25Z"
+  },
+  {
+    "name": "ai-image-upscaler",
+    "full_name": "Onyxoacolander/ai-image-upscaler",
+    "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+    "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+    "stars": 175,
+    "language": null,
+    "updated_at": "2026-12-07T13:00:25Z"
+  },
+  {
+    "name": "Dify-Ai-Webui-x64",
+    "full_name": "RoninJournal/Dify-Ai-Webui-x64",
+    "description": "Dify Ai Webui offers a portable x64 Windows distribution with local profiles, startup component loading, and optional hotkeys.",
+    "url": "https://github.com/RoninJournal/Dify-Ai-Webui-x64",
+    "stars": 112,
+    "language": null,
+    "updated_at": "2026-12-07T01:52:04Z"
   },
   {
     "name": "Dify-Ai-Webui-Portable",
@@ -70,23 +88,5 @@
     "stars": 112,
     "language": null,
     "updated_at": "2026-12-07T01:39:21Z"
-  },
-  {
-    "name": "Dify-Ai-Webui-x64",
-    "full_name": "RoninJournal/Dify-Ai-Webui-x64",
-    "description": "Dify Ai Webui offers a portable x64 Windows distribution with local profiles, startup component loading, and optional hotkeys.",
-    "url": "https://github.com/RoninJournal/Dify-Ai-Webui-x64",
-    "stars": 111,
-    "language": null,
-    "updated_at": "2026-12-07T01:35:51Z"
-  },
-  {
-    "name": "QuireAi",
-    "full_name": "jwuthri-cloud/QuireAi",
-    "description": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
-    "url": "https://github.com/jwuthri-cloud/QuireAi",
-    "stars": 91,
-    "language": "Python",
-    "updated_at": "2026-12-06T13:14:47Z"
   }
 ]
