@@ -1,4 +1,13 @@
 {
-  "generated_at": "2026-12-07 14:44:30",
-  "news": []
+  "generated_at": "2026-12-08 04:49:19",
+  "news": [
+    {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "source": "Hacker News",
+      "time": "2026-12-08 02:03",
+      "score": 53,
+      "comments": 5
+    }
+  ]
 }

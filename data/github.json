@@ -4,54 +4,63 @@
     "full_name": "aporiafox/AI-Xue",
     "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 279,
+    "stars": 496,
     "language": "Typst",
-    "updated_at": "2026-12-07T14:43:46Z"
+    "updated_at": "2026-12-08T04:45:09Z"
+  },
+  {
+    "name": "patchmind-free-api-for-blender",
+    "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+    "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "stars": 360,
+    "language": null,
+    "updated_at": "2026-12-08T04:48:37Z"
   },
   {
     "name": "MRNote",
     "full_name": "mrnote-ai/MRNote",
     "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 247,
+    "stars": 321,
     "language": "TypeScript",
-    "updated_at": "2026-12-07T14:43:24Z"
+    "updated_at": "2026-12-08T04:16:20Z"
   },
   {
     "name": "pawn",
     "full_name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 241,
+    "stars": 302,
     "language": "Python",
-    "updated_at": "2026-12-07T14:29:09Z"
+    "updated_at": "2026-12-08T04:32:50Z"
   },
   {
     "name": "laravel-cobol",
     "full_name": "pihedy/laravel-cobol",
     "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
     "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 229,
+    "stars": 247,
     "language": "COBOL",
-    "updated_at": "2026-12-07T11:29:56Z"
+    "updated_at": "2026-12-08T03:47:09Z"
   },
   {
     "name": "Upscayl",
     "full_name": "BarrierPupa58/Upscayl",
     "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
     "url": "https://github.com/BarrierPupa58/Upscayl",
-    "stars": 206,
+    "stars": 205,
     "language": null,
-    "updated_at": "2026-12-07T13:42:32Z"
+    "updated_at": "2026-12-08T00:26:11Z"
   },
   {
     "name": "ComfyUI",
     "full_name": "PrivateInverter/ComfyUI",
     "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
     "url": "https://github.com/PrivateInverter/ComfyUI",
-    "stars": 206,
+    "stars": 205,
     "language": null,
-    "updated_at": "2026-12-07T13:42:32Z"
+    "updated_at": "2026-12-07T16:10:36Z"
   },
   {
     "name": "ai-crypto-signals",
@@ -79,14 +88,5 @@
     "stars": 112,
     "language": null,
     "updated_at": "2026-12-07T01:52:04Z"
-  },
-  {
-    "name": "Dify-Ai-Webui-Portable",
-    "full_name": "Phasekruwrath/Dify-Ai-Webui-Portable",
-    "description": "Dify Ai Webui provides a portable Windows x64 package with local configuration, an optional overlay, and remappable hotkeys.",
-    "url": "https://github.com/Phasekruwrath/Dify-Ai-Webui-Portable",
-    "stars": 112,
-    "language": null,
-    "updated_at": "2026-12-07T01:39:21Z"
   }
 ]
