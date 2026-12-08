@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-12-08 04:49:19",
+  "generated_at": "2026-12-08 20:02:44",
   "news": [
     {
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "url": "https://zhoujingyu.com/nedo/",
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News",
-      "time": "2026-12-08 02:03",
-      "score": 53,
-      "comments": 5
+      "time": "2026-12-08 17:00",
+      "score": 139,
+      "comments": 45
+    },
+    {
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "source": "Hacker News",
+      "time": "2026-12-08 19:15",
+      "score": 18,
+      "comments": 18
     }
   ]
 }

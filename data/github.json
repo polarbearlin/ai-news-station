@@ -4,45 +4,54 @@
     "full_name": "aporiafox/AI-Xue",
     "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 496,
+    "stars": 689,
     "language": "Typst",
-    "updated_at": "2026-12-08T04:45:09Z"
+    "updated_at": "2026-12-08T19:54:21Z"
   },
   {
     "name": "patchmind-free-api-for-blender",
     "full_name": "onuncapca1973/patchmind-free-api-for-blender",
     "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 360,
+    "stars": 615,
     "language": null,
-    "updated_at": "2026-12-08T04:48:37Z"
+    "updated_at": "2026-12-08T19:56:47Z"
+  },
+  {
+    "name": "walzer",
+    "full_name": "DominikScholz/walzer",
+    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+    "url": "https://github.com/DominikScholz/walzer",
+    "stars": 388,
+    "language": "TypeScript",
+    "updated_at": "2026-12-08T19:57:42Z"
   },
   {
     "name": "MRNote",
     "full_name": "mrnote-ai/MRNote",
     "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 321,
+    "stars": 359,
     "language": "TypeScript",
-    "updated_at": "2026-12-08T04:16:20Z"
+    "updated_at": "2026-12-08T18:53:04Z"
   },
   {
     "name": "pawn",
     "full_name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 302,
+    "stars": 324,
     "language": "Python",
-    "updated_at": "2026-12-08T04:32:50Z"
+    "updated_at": "2026-12-08T20:02:24Z"
   },
   {
     "name": "laravel-cobol",
     "full_name": "pihedy/laravel-cobol",
     "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
     "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 247,
+    "stars": 261,
     "language": "COBOL",
-    "updated_at": "2026-12-08T03:47:09Z"
+    "updated_at": "2026-12-08T19:56:33Z"
   },
   {
     "name": "Upscayl",
@@ -63,6 +72,15 @@
     "updated_at": "2026-12-07T16:10:36Z"
   },
   {
+    "name": "ai-image-upscaler",
+    "full_name": "Onyxoacolander/ai-image-upscaler",
+    "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+    "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+    "stars": 176,
+    "language": null,
+    "updated_at": "2026-12-08T14:59:08Z"
+  },
+  {
     "name": "ai-crypto-signals",
     "full_name": "Oiltheexemplify/ai-crypto-signals",
     "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
@@ -70,23 +88,5 @@
     "stars": 176,
     "language": null,
     "updated_at": "2026-12-07T13:00:25Z"
-  },
-  {
-    "name": "ai-image-upscaler",
-    "full_name": "Onyxoacolander/ai-image-upscaler",
-    "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
-    "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-    "stars": 175,
-    "language": null,
-    "updated_at": "2026-12-07T13:00:25Z"
-  },
-  {
-    "name": "Dify-Ai-Webui-x64",
-    "full_name": "RoninJournal/Dify-Ai-Webui-x64",
-    "description": "Dify Ai Webui offers a portable x64 Windows distribution with local profiles, startup component loading, and optional hotkeys.",
-    "url": "https://github.com/RoninJournal/Dify-Ai-Webui-x64",
-    "stars": 112,
-    "language": null,
-    "updated_at": "2026-12-07T01:52:04Z"
   }
 ]
