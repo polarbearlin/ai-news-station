@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-08 20:02:44",
+  "generated_at": "2026-12-09 09:57:55",
   "news": [
     {
-      "title": "State of AI 2026 by OpenRouter",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "time": "2026-12-08 19:57",
+      "score": 346,
+      "comments": 140
+    },
+    {
+      "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News",
       "time": "2026-12-08 17:00",
-      "score": 139,
-      "comments": 45
-    },
-    {
-      "title": "Why I worry about superhuman AI persuasion",
-      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-      "source": "Hacker News",
-      "time": "2026-12-08 19:15",
-      "score": 18,
-      "comments": 18
+      "score": 468,
+      "comments": 159
     }
   ]
 }

@@ -2,74 +2,47 @@
   {
     "name": "AI-Xue",
     "full_name": "aporiafox/AI-Xue",
-    "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 689,
+    "stars": 753,
     "language": "Typst",
-    "updated_at": "2026-12-08T19:54:21Z"
+    "updated_at": "2026-12-09T09:54:52Z"
   },
   {
     "name": "patchmind-free-api-for-blender",
     "full_name": "onuncapca1973/patchmind-free-api-for-blender",
     "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 615,
+    "stars": 713,
     "language": null,
-    "updated_at": "2026-12-08T19:56:47Z"
+    "updated_at": "2026-12-09T09:42:31Z"
   },
   {
     "name": "walzer",
     "full_name": "DominikScholz/walzer",
     "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
     "url": "https://github.com/DominikScholz/walzer",
-    "stars": 388,
+    "stars": 534,
     "language": "TypeScript",
-    "updated_at": "2026-12-08T19:57:42Z"
+    "updated_at": "2026-12-09T09:56:38Z"
   },
   {
-    "name": "MRNote",
-    "full_name": "mrnote-ai/MRNote",
-    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-    "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 359,
-    "language": "TypeScript",
-    "updated_at": "2026-12-08T18:53:04Z"
+    "name": "sleepytoken",
+    "full_name": "erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 356,
+    "language": "Rust",
+    "updated_at": "2026-12-09T09:54:54Z"
   },
   {
     "name": "pawn",
     "full_name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 324,
+    "stars": 337,
     "language": "Python",
-    "updated_at": "2026-12-08T20:02:24Z"
-  },
-  {
-    "name": "laravel-cobol",
-    "full_name": "pihedy/laravel-cobol",
-    "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
-    "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 261,
-    "language": "COBOL",
-    "updated_at": "2026-12-08T19:56:33Z"
-  },
-  {
-    "name": "Upscayl",
-    "full_name": "BarrierPupa58/Upscayl",
-    "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
-    "url": "https://github.com/BarrierPupa58/Upscayl",
-    "stars": 205,
-    "language": null,
-    "updated_at": "2026-12-08T00:26:11Z"
-  },
-  {
-    "name": "ComfyUI",
-    "full_name": "PrivateInverter/ComfyUI",
-    "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
-    "url": "https://github.com/PrivateInverter/ComfyUI",
-    "stars": 205,
-    "language": null,
-    "updated_at": "2026-12-07T16:10:36Z"
+    "updated_at": "2026-12-09T09:19:38Z"
   },
   {
     "name": "ai-image-upscaler",
@@ -88,5 +61,32 @@
     "stars": 176,
     "language": null,
     "updated_at": "2026-12-07T13:00:25Z"
+  },
+  {
+    "name": "awesome-academic-map-tw",
+    "full_name": "iamvista/awesome-academic-map-tw",
+    "description": "臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語）",
+    "url": "https://github.com/iamvista/awesome-academic-map-tw",
+    "stars": 109,
+    "language": "JavaScript",
+    "updated_at": "2026-12-09T04:09:16Z"
+  },
+  {
+    "name": "QuireAi",
+    "full_name": "jwuthri-cloud/QuireAi",
+    "description": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
+    "url": "https://github.com/jwuthri-cloud/QuireAi",
+    "stars": 92,
+    "language": "Python",
+    "updated_at": "2026-12-07T05:39:28Z"
+  },
+  {
+    "name": "unsloth-windows-local-ai-dalelor",
+    "full_name": "Harsh0704H/unsloth-windows-local-ai-dalelor",
+    "description": "Unsloth Windows Local Ai Dalelor: local AI environment setup and operation for Windows.",
+    "url": "https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor",
+    "stars": 80,
+    "language": "HTML",
+    "updated_at": "2026-12-08T14:55:19Z"
   }
 ]
