@@ -4,81 +4,81 @@
     "full_name": "aporiafox/AI-Xue",
     "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 775,
+    "stars": 809,
     "language": "Typst",
-    "updated_at": "2026-12-10T02:05:55Z"
+    "updated_at": "2026-12-10T18:16:00Z"
   },
   {
     "name": "patchmind-free-api-for-blender",
     "full_name": "onuncapca1973/patchmind-free-api-for-blender",
     "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 713,
+    "stars": 714,
     "language": null,
-    "updated_at": "2026-12-09T09:42:31Z"
-  },
-  {
-    "name": "walzer",
-    "full_name": "DominikScholz/walzer",
-    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-    "url": "https://github.com/DominikScholz/walzer",
-    "stars": 648,
-    "language": "TypeScript",
-    "updated_at": "2026-12-10T02:27:03Z"
-  },
-  {
-    "name": "OllamaDesktop",
-    "full_name": "fiendpelicanmarch/OllamaDesktop",
-    "description": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
-    "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
-    "stars": 592,
-    "language": null,
-    "updated_at": "2026-12-09T23:56:55Z"
+    "updated_at": "2026-12-10T04:25:31Z"
   },
   {
     "name": "sleepytoken",
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 562,
+    "stars": 703,
     "language": "Rust",
-    "updated_at": "2026-12-10T02:27:57Z"
+    "updated_at": "2026-12-10T18:38:56Z"
+  },
+  {
+    "name": "walzer",
+    "full_name": "DominikScholz/walzer",
+    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+    "url": "https://github.com/DominikScholz/walzer",
+    "stars": 682,
+    "language": "TypeScript",
+    "updated_at": "2026-12-10T18:58:39Z"
   },
   {
     "name": "pawn",
     "full_name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 348,
+    "stars": 356,
     "language": "Python",
-    "updated_at": "2026-12-10T00:28:39Z"
+    "updated_at": "2026-12-10T15:38:39Z"
   },
   {
     "name": "ai-image-upscaler",
     "full_name": "Onyxoacolander/ai-image-upscaler",
     "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
     "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-    "stars": 176,
+    "stars": 171,
     "language": null,
-    "updated_at": "2026-12-08T14:59:08Z"
+    "updated_at": "2026-12-10T09:49:46Z"
   },
   {
     "name": "ai-crypto-signals",
     "full_name": "Oiltheexemplify/ai-crypto-signals",
     "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
     "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-    "stars": 176,
+    "stars": 171,
     "language": null,
-    "updated_at": "2026-12-07T13:00:25Z"
+    "updated_at": "2026-12-10T09:49:46Z"
   },
   {
     "name": "AI-Engineering-Lab",
     "full_name": "QuarkLocksmithDetect/AI-Engineering-Lab",
     "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
     "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-    "stars": 118,
+    "stars": 121,
     "language": null,
-    "updated_at": "2026-12-10T00:31:24Z"
+    "updated_at": "2026-12-10T07:45:18Z"
+  },
+  {
+    "name": "GPT-Crawler-Site-Knowledge",
+    "full_name": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+    "description": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
+    "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+    "stars": 117,
+    "language": null,
+    "updated_at": "2026-12-10T07:59:51Z"
   },
   {
     "name": "TanStack-AI-SDK",
