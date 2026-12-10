@@ -1,21 +1,37 @@
 {
-  "generated_at": "2026-12-09 09:57:55",
+  "generated_at": "2026-12-10 02:29:32",
   "news": [
     {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
       "source": "Hacker News",
-      "time": "2026-12-08 19:57",
-      "score": 346,
-      "comments": 140
+      "time": "2026-12-10 00:10",
+      "score": 65,
+      "comments": 32
     },
     {
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "source": "Hacker News",
-      "time": "2026-12-08 17:00",
-      "score": 468,
-      "comments": 159
+      "time": "2026-12-09 21:16",
+      "score": 382,
+      "comments": 200
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "Hacker News",
+      "time": "2026-12-09 14:59",
+      "score": 488,
+      "comments": 165
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "Hacker News",
+      "time": "2026-12-09 21:50",
+      "score": 50,
+      "comments": 34
     }
   ]
 }
