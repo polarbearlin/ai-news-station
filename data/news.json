@@ -1,13 +1,37 @@
 {
-  "generated_at": "2026-12-10 19:16:29",
+  "generated_at": "2026-12-11 09:58:58",
   "news": [
     {
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source": "Hacker News",
-      "time": "2026-12-10 19:11",
-      "score": 5,
-      "comments": 0
+      "time": "2026-12-11 05:00",
+      "score": 425,
+      "comments": 88
+    },
+    {
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "source": "Hacker News",
+      "time": "2026-12-10 11:40",
+      "score": 65,
+      "comments": 224
+    },
+    {
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "source": "Hacker News",
+      "time": "2026-12-11 06:19",
+      "score": 122,
+      "comments": 55
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "Hacker News",
+      "time": "2026-12-11 01:42",
+      "score": 170,
+      "comments": 121
     }
   ]
 }

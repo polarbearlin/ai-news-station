@@ -1,48 +1,39 @@
 [
   {
-    "name": "AI-Xue",
-    "full_name": "aporiafox/AI-Xue",
-    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-    "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 809,
-    "language": "Typst",
-    "updated_at": "2026-12-10T18:16:00Z"
+    "name": "sleepytoken",
+    "full_name": "erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 770,
+    "language": "Rust",
+    "updated_at": "2026-12-11T09:42:15Z"
   },
   {
     "name": "patchmind-free-api-for-blender",
     "full_name": "onuncapca1973/patchmind-free-api-for-blender",
     "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 714,
+    "stars": 715,
     "language": null,
-    "updated_at": "2026-12-10T04:25:31Z"
-  },
-  {
-    "name": "sleepytoken",
-    "full_name": "erkamyaman/sleepytoken",
-    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 703,
-    "language": "Rust",
-    "updated_at": "2026-12-10T18:38:56Z"
+    "updated_at": "2026-12-11T03:55:30Z"
   },
   {
     "name": "walzer",
     "full_name": "DominikScholz/walzer",
     "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
     "url": "https://github.com/DominikScholz/walzer",
-    "stars": 682,
+    "stars": 699,
     "language": "TypeScript",
-    "updated_at": "2026-12-10T18:58:39Z"
+    "updated_at": "2026-12-11T07:19:53Z"
   },
   {
     "name": "pawn",
     "full_name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 356,
+    "stars": 361,
     "language": "Python",
-    "updated_at": "2026-12-10T15:38:39Z"
+    "updated_at": "2026-12-11T09:41:08Z"
   },
   {
     "name": "ai-image-upscaler",
@@ -85,6 +76,15 @@
     "full_name": "Manevoappraise/TanStack-AI-SDK",
     "description": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
     "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
+    "stars": 116,
+    "language": null,
+    "updated_at": "2026-12-09T17:45:48Z"
+  },
+  {
+    "name": "TanStack-AI-Toolkit",
+    "full_name": "MayorBurst81/TanStack-AI-Toolkit",
+    "description": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+    "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
     "stars": 116,
     "language": null,
     "updated_at": "2026-12-09T17:45:48Z"
