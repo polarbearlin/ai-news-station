@@ -4,9 +4,18 @@
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 770,
+    "stars": 960,
     "language": "Rust",
-    "updated_at": "2026-12-11T09:42:15Z"
+    "updated_at": "2026-12-12T04:47:03Z"
+  },
+  {
+    "name": "walzer",
+    "full_name": "DominikScholz/walzer",
+    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+    "url": "https://github.com/DominikScholz/walzer",
+    "stars": 722,
+    "language": "TypeScript",
+    "updated_at": "2026-12-12T04:44:03Z"
   },
   {
     "name": "patchmind-free-api-for-blender",
@@ -18,40 +27,31 @@
     "updated_at": "2026-12-11T03:55:30Z"
   },
   {
-    "name": "walzer",
-    "full_name": "DominikScholz/walzer",
-    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-    "url": "https://github.com/DominikScholz/walzer",
-    "stars": 699,
-    "language": "TypeScript",
-    "updated_at": "2026-12-11T07:19:53Z"
-  },
-  {
     "name": "pawn",
     "full_name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 361,
+    "stars": 364,
     "language": "Python",
-    "updated_at": "2026-12-11T09:41:08Z"
+    "updated_at": "2026-12-12T03:46:24Z"
   },
   {
-    "name": "ai-image-upscaler",
-    "full_name": "Onyxoacolander/ai-image-upscaler",
-    "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
-    "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-    "stars": 171,
+    "name": "local-llm-chat-ui",
+    "full_name": "MANMAY01-bug/local-llm-chat-ui",
+    "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+    "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+    "stars": 223,
     "language": null,
-    "updated_at": "2026-12-10T09:49:46Z"
+    "updated_at": "2026-12-11T21:45:30Z"
   },
   {
-    "name": "ai-crypto-signals",
-    "full_name": "Oiltheexemplify/ai-crypto-signals",
-    "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-    "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-    "stars": 171,
-    "language": null,
-    "updated_at": "2026-12-10T09:49:46Z"
+    "name": "WorldAAKit",
+    "full_name": "MassLab-SII/WorldAAKit",
+    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+    "url": "https://github.com/MassLab-SII/WorldAAKit",
+    "stars": 139,
+    "language": "Python",
+    "updated_at": "2026-12-12T05:04:29Z"
   },
   {
     "name": "AI-Engineering-Lab",

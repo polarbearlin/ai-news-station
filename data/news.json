@@ -1,37 +1,29 @@
 {
-  "generated_at": "2026-12-11 09:58:58",
+  "generated_at": "2026-12-12 05:14:19",
   "news": [
     {
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
-      "time": "2026-12-11 05:00",
-      "score": 425,
-      "comments": 88
+      "time": "2026-12-11 18:57",
+      "score": 1275,
+      "comments": 717
     },
     {
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
       "source": "Hacker News",
-      "time": "2026-12-10 11:40",
-      "score": 65,
-      "comments": 224
+      "time": "2026-12-12 01:34",
+      "score": 28,
+      "comments": 11
     },
     {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
       "source": "Hacker News",
-      "time": "2026-12-11 06:19",
-      "score": 122,
-      "comments": 55
-    },
-    {
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "source": "Hacker News",
-      "time": "2026-12-11 01:42",
-      "score": 170,
-      "comments": 121
+      "time": "2026-12-11 23:26",
+      "score": 53,
+      "comments": 7
     }
   ]
 }
