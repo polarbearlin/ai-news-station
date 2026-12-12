@@ -4,36 +4,36 @@
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 960,
+    "stars": 1064,
     "language": "Rust",
-    "updated_at": "2026-12-12T04:47:03Z"
+    "updated_at": "2026-12-12T23:43:16Z"
   },
   {
     "name": "walzer",
     "full_name": "DominikScholz/walzer",
     "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
     "url": "https://github.com/DominikScholz/walzer",
-    "stars": 722,
+    "stars": 748,
     "language": "TypeScript",
-    "updated_at": "2026-12-12T04:44:03Z"
+    "updated_at": "2026-12-12T23:16:47Z"
   },
   {
     "name": "patchmind-free-api-for-blender",
     "full_name": "onuncapca1973/patchmind-free-api-for-blender",
     "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 715,
+    "stars": 716,
     "language": null,
-    "updated_at": "2026-12-11T03:55:30Z"
+    "updated_at": "2026-12-12T11:16:50Z"
   },
   {
     "name": "pawn",
     "full_name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 364,
+    "stars": 374,
     "language": "Python",
-    "updated_at": "2026-12-12T03:46:24Z"
+    "updated_at": "2026-12-12T23:10:54Z"
   },
   {
     "name": "local-llm-chat-ui",
@@ -41,17 +41,17 @@
     "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
     "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
     "stars": 223,
-    "language": null,
-    "updated_at": "2026-12-11T21:45:30Z"
+    "language": "CMake",
+    "updated_at": "2026-12-12T18:08:21Z"
   },
   {
     "name": "WorldAAKit",
     "full_name": "MassLab-SII/WorldAAKit",
     "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
     "url": "https://github.com/MassLab-SII/WorldAAKit",
-    "stars": 139,
+    "stars": 170,
     "language": "Python",
-    "updated_at": "2026-12-12T05:04:29Z"
+    "updated_at": "2026-12-12T23:38:14Z"
   },
   {
     "name": "AI-Engineering-Lab",

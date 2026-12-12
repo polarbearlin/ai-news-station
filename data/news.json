@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-12-12 05:14:19",
+  "generated_at": "2026-12-12 23:43:38",
   "news": [
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
-      "time": "2026-12-11 18:57",
-      "score": 1275,
-      "comments": 717
+      "time": "2026-12-12 22:48",
+      "score": 15,
+      "comments": 1
     },
     {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "url": "https://eraofai.org/",
+      "title": "A Brain Tumor Patient's Journey",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
       "source": "Hacker News",
-      "time": "2026-12-12 01:34",
-      "score": 28,
-      "comments": 11
-    },
-    {
-      "title": "TensorFlow Enters Maintenance Mode",
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "source": "Hacker News",
-      "time": "2026-12-11 23:26",
-      "score": 53,
-      "comments": 7
+      "time": "2026-12-10 19:07",
+      "score": 54,
+      "comments": 6
     }
   ]
 }
