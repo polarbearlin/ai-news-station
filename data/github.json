@@ -4,18 +4,18 @@
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1064,
+    "stars": 1131,
     "language": "Rust",
-    "updated_at": "2026-12-12T23:43:16Z"
+    "updated_at": "2026-12-13T11:54:54Z"
   },
   {
     "name": "walzer",
     "full_name": "DominikScholz/walzer",
     "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
     "url": "https://github.com/DominikScholz/walzer",
-    "stars": 748,
+    "stars": 768,
     "language": "TypeScript",
-    "updated_at": "2026-12-12T23:16:47Z"
+    "updated_at": "2026-12-13T11:52:51Z"
   },
   {
     "name": "patchmind-free-api-for-blender",
@@ -27,31 +27,22 @@
     "updated_at": "2026-12-12T11:16:50Z"
   },
   {
-    "name": "pawn",
-    "full_name": "d3xvn/pawn",
-    "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-    "url": "https://github.com/d3xvn/pawn",
-    "stars": 374,
-    "language": "Python",
-    "updated_at": "2026-12-12T23:10:54Z"
-  },
-  {
     "name": "local-llm-chat-ui",
     "full_name": "MANMAY01-bug/local-llm-chat-ui",
     "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
     "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-    "stars": 223,
+    "stars": 224,
     "language": "CMake",
-    "updated_at": "2026-12-12T18:08:21Z"
+    "updated_at": "2026-12-13T00:41:39Z"
   },
   {
     "name": "WorldAAKit",
     "full_name": "MassLab-SII/WorldAAKit",
     "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
     "url": "https://github.com/MassLab-SII/WorldAAKit",
-    "stars": 170,
+    "stars": 188,
     "language": "Python",
-    "updated_at": "2026-12-12T23:38:14Z"
+    "updated_at": "2026-12-13T11:12:26Z"
   },
   {
     "name": "AI-Engineering-Lab",
@@ -88,5 +79,14 @@
     "stars": 116,
     "language": null,
     "updated_at": "2026-12-09T17:45:48Z"
+  },
+  {
+    "name": "AI-Engineering-Workshop",
+    "full_name": "raingracklegive/AI-Engineering-Workshop",
+    "description": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
+    "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
+    "stars": 116,
+    "language": null,
+    "updated_at": "2026-12-09T17:45:49Z"
   }
 ]
