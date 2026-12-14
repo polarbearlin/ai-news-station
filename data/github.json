@@ -4,9 +4,18 @@
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1234,
+    "stars": 1535,
     "language": "Rust",
-    "updated_at": "2026-12-14T03:22:51Z"
+    "updated_at": "2026-12-14T20:21:19Z"
+  },
+  {
+    "name": "WorldAAKit",
+    "full_name": "MassLab-SII/WorldAAKit",
+    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+    "url": "https://github.com/MassLab-SII/WorldAAKit",
+    "stars": 233,
+    "language": "Python",
+    "updated_at": "2026-12-14T20:10:44Z"
   },
   {
     "name": "local-llm-chat-ui",
@@ -16,15 +25,6 @@
     "stars": 224,
     "language": "CMake",
     "updated_at": "2026-12-13T17:46:16Z"
-  },
-  {
-    "name": "WorldAAKit",
-    "full_name": "MassLab-SII/WorldAAKit",
-    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-    "url": "https://github.com/MassLab-SII/WorldAAKit",
-    "stars": 212,
-    "language": "Python",
-    "updated_at": "2026-12-14T02:57:31Z"
   },
   {
     "name": "AI-Engineering-Lab",
@@ -85,8 +85,8 @@
     "full_name": "Sasha-xdd/llm-jailbreak-hub",
     "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
     "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-    "stars": 110,
+    "stars": 111,
     "language": "HTML",
-    "updated_at": "2026-12-13T23:08:16Z"
+    "updated_at": "2026-12-14T15:24:39Z"
   }
 ]
