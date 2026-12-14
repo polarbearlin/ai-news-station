@@ -4,27 +4,9 @@
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1131,
+    "stars": 1234,
     "language": "Rust",
-    "updated_at": "2026-12-13T11:54:54Z"
-  },
-  {
-    "name": "walzer",
-    "full_name": "DominikScholz/walzer",
-    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-    "url": "https://github.com/DominikScholz/walzer",
-    "stars": 768,
-    "language": "TypeScript",
-    "updated_at": "2026-12-13T11:52:51Z"
-  },
-  {
-    "name": "patchmind-free-api-for-blender",
-    "full_name": "onuncapca1973/patchmind-free-api-for-blender",
-    "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 716,
-    "language": null,
-    "updated_at": "2026-12-12T11:16:50Z"
+    "updated_at": "2026-12-14T03:22:51Z"
   },
   {
     "name": "local-llm-chat-ui",
@@ -33,16 +15,16 @@
     "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
     "stars": 224,
     "language": "CMake",
-    "updated_at": "2026-12-13T00:41:39Z"
+    "updated_at": "2026-12-13T17:46:16Z"
   },
   {
     "name": "WorldAAKit",
     "full_name": "MassLab-SII/WorldAAKit",
     "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
     "url": "https://github.com/MassLab-SII/WorldAAKit",
-    "stars": 188,
+    "stars": 212,
     "language": "Python",
-    "updated_at": "2026-12-13T11:12:26Z"
+    "updated_at": "2026-12-14T02:57:31Z"
   },
   {
     "name": "AI-Engineering-Lab",
@@ -88,5 +70,23 @@
     "stars": 116,
     "language": null,
     "updated_at": "2026-12-09T17:45:49Z"
+  },
+  {
+    "name": "GPT-Crawler-Knowledge",
+    "full_name": "PentagonHunterSpike/GPT-Crawler-Knowledge",
+    "description": "GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.",
+    "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
+    "stars": 116,
+    "language": null,
+    "updated_at": "2026-12-09T17:45:49Z"
+  },
+  {
+    "name": "llm-jailbreak-hub",
+    "full_name": "Sasha-xdd/llm-jailbreak-hub",
+    "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
+    "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+    "stars": 110,
+    "language": "HTML",
+    "updated_at": "2026-12-13T23:08:16Z"
   }
 ]
