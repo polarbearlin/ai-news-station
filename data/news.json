@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-12-14 20:27:40",
+  "generated_at": "2026-12-15 18:35:09",
   "news": [
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "source": "Hacker News",
-      "time": "2026-12-14 12:40",
-      "score": 1540,
-      "comments": 682
+      "time": "2026-12-15 16:19",
+      "score": 55,
+      "comments": 11
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Hacker News",
+      "time": "2026-12-15 14:53",
+      "score": 109,
+      "comments": 14
     }
   ]
 }

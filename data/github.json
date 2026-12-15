@@ -1,92 +1,92 @@
 [
   {
-    "name": "sleepytoken",
-    "full_name": "erkamyaman/sleepytoken",
-    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1535,
-    "language": "Rust",
-    "updated_at": "2026-12-14T20:21:19Z"
-  },
-  {
-    "name": "WorldAAKit",
-    "full_name": "MassLab-SII/WorldAAKit",
-    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-    "url": "https://github.com/MassLab-SII/WorldAAKit",
-    "stars": 233,
-    "language": "Python",
-    "updated_at": "2026-12-14T20:10:44Z"
-  },
-  {
     "name": "local-llm-chat-ui",
     "full_name": "MANMAY01-bug/local-llm-chat-ui",
     "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
     "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-    "stars": 224,
+    "stars": 225,
     "language": "CMake",
-    "updated_at": "2026-12-13T17:46:16Z"
-  },
-  {
-    "name": "AI-Engineering-Lab",
-    "full_name": "QuarkLocksmithDetect/AI-Engineering-Lab",
-    "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-    "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-    "stars": 121,
-    "language": null,
-    "updated_at": "2026-12-10T07:45:18Z"
-  },
-  {
-    "name": "GPT-Crawler-Site-Knowledge",
-    "full_name": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-    "description": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
-    "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-    "stars": 117,
-    "language": null,
-    "updated_at": "2026-12-10T07:59:51Z"
-  },
-  {
-    "name": "TanStack-AI-SDK",
-    "full_name": "Manevoappraise/TanStack-AI-SDK",
-    "description": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
-    "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
-    "stars": 116,
-    "language": null,
-    "updated_at": "2026-12-09T17:45:48Z"
-  },
-  {
-    "name": "TanStack-AI-Toolkit",
-    "full_name": "MayorBurst81/TanStack-AI-Toolkit",
-    "description": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
-    "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
-    "stars": 116,
-    "language": null,
-    "updated_at": "2026-12-09T17:45:48Z"
-  },
-  {
-    "name": "AI-Engineering-Workshop",
-    "full_name": "raingracklegive/AI-Engineering-Workshop",
-    "description": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
-    "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
-    "stars": 116,
-    "language": null,
-    "updated_at": "2026-12-09T17:45:49Z"
-  },
-  {
-    "name": "GPT-Crawler-Knowledge",
-    "full_name": "PentagonHunterSpike/GPT-Crawler-Knowledge",
-    "description": "GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.",
-    "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
-    "stars": 116,
-    "language": null,
-    "updated_at": "2026-12-09T17:45:49Z"
+    "updated_at": "2026-12-15T07:37:36Z"
   },
   {
     "name": "llm-jailbreak-hub",
     "full_name": "Sasha-xdd/llm-jailbreak-hub",
     "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
     "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-    "stars": 111,
+    "stars": 115,
     "language": "HTML",
-    "updated_at": "2026-12-14T15:24:39Z"
+    "updated_at": "2026-12-15T12:36:17Z"
+  },
+  {
+    "name": "bimproxy-mcp",
+    "full_name": "bimproxy/bimproxy-mcp",
+    "description": "Open source Revit MCP server: connect Claude and other AI assistants to Autodesk Revit to read, model and document your BIM model. Anonymization on by default. Free (Apache-2.0).",
+    "url": "https://github.com/bimproxy/bimproxy-mcp",
+    "stars": 95,
+    "language": "C#",
+    "updated_at": "2026-12-15T11:26:23Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide",
+    "full_name": "sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide",
+    "description": "2026 年 12 月 8 日，微软总裁布拉德·史密斯发文呼吁建立清晰的前沿 AI 治理规则与人类监督机制——深度拆解成长型企业与工作室在引入多款海外 AI 工具时，怎么用 CoreGold 虚拟卡 实现财务层面的“可控、可审、可随时熔断”",
+    "url": "https://github.com/sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide",
+    "stars": 78,
+    "language": null,
+    "updated_at": "2026-12-15T11:15:22Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide",
+    "full_name": "bdmdakash348-crypto/coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide",
+    "description": "2026 年 12 月 8 日 – 9 日，埃隆·马斯克关于 AI 能力边界的最新表态再度引爆全球热议——深度拆解 AI 极客与“一人公司”超级个体在横向对比、同时订阅多家顶级推理模型时，怎么用 CoreGold 虚拟卡 轻松搞定全球会员开通与灵活切换。",
+    "url": "https://github.com/bdmdakash348-crypto/coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide",
+    "stars": 77,
+    "language": null,
+    "updated_at": "2026-12-15T11:15:19Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide",
+    "full_name": "mdm309348-dotcom/coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide",
+    "description": "2026 年 12 月 8 日，三星电子宣布以 144.6 亿美元收购美国数据中心冷却系统制造商 Modexus Solutions，持续加码 AI 算力基础设施——深度拆解运维工程师、独立站站长与云端开发者怎么用 CoreGold 虚拟卡 管好海外服务器、域名与 CDN 账单。",
+    "url": "https://github.com/mdm309348-dotcom/coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide",
+    "stars": 77,
+    "language": null,
+    "updated_at": "2026-12-15T11:34:49Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide",
+    "full_name": "jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide",
+    "description": "2026 年 12 月 8 日，谷歌正式发布新一代图像模型 Nano Banana 3，大幅强化画面精细控制、多场景角色一致性与多轮图像编辑能力——深度拆解设计师、电商卖家与视觉创作者在高频调用海外生图引擎时，怎么用 CoreGold 虚拟卡 实现“主力订阅稳续费 + 算力包不超支”。",
+    "url": "https://github.com/jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide",
+    "stars": 77,
+    "language": null,
+    "updated_at": "2026-12-15T11:05:21Z"
+  },
+  {
+    "name": "-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide",
+    "full_name": "blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide",
+    "description": "2026 年 12 月 8 日，字节跳动整合信息平台业务并由 CEO 梁汝波亲自兼任大模型部门负责人，内容生态与 AI 创造力加速融合——深度拆解短视频出海、AI 漫剧与海外内容矩阵团队怎么用 CoreGold 虚拟卡 实现多账号隔离与精准 ROI 核算。",
+    "url": "https://github.com/blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide",
+    "stars": 77,
+    "language": null,
+    "updated_at": "2026-12-15T11:05:21Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide",
+    "full_name": "zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide",
+    "description": "2026 年 12 月 8 日，CNN 科学频道专题报道 AI 推理模型如何成为数学家与科研人员的“望远镜”——深度拆解科研工作者、研究生与量化建模团队在订阅高阶推理模型与云端计算环境时，怎么用 CoreGold 虚拟卡 便捷完成跨境支付。",
+    "url": "https://github.com/zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide",
+    "stars": 74,
+    "language": null,
+    "updated_at": "2026-12-15T11:35:32Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide",
+    "full_name": "geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide",
+    "description": "At Tsinghua University's inaugural Future City Forum (Dec 9, 2026), scholars highlighted AI-driven urban digital twins and multi-source data modeling—see how simulation engineers, architects, and researchers manage cloud GPU and 3D software budgets with CoreGold.",
+    "url": "https://github.com/geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide",
+    "stars": 73,
+    "language": null,
+    "updated_at": "2026-12-15T11:34:17Z"
   }
 ]
