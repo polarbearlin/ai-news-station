@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-16 09:07:10",
+  "generated_at": "2026-12-16 20:49:48",
   "news": [
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "Hacker News",
-      "time": "2026-12-16 03:26",
-      "score": 197,
-      "comments": 121
+      "time": "2026-12-16 16:23",
+      "score": 216,
+      "comments": 94
     },
     {
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News",
-      "time": "2026-12-16 01:42",
-      "score": 131,
-      "comments": 54
+      "time": "2026-12-16 15:19",
+      "score": 309,
+      "comments": 88
     }
   ]
 }

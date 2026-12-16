@@ -6,7 +6,7 @@
     "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
     "stars": 225,
     "language": "CMake",
-    "updated_at": "2026-12-15T07:37:36Z"
+    "updated_at": "2026-12-16T19:05:11Z"
   },
   {
     "name": "bimproxy-mcp",
@@ -31,27 +31,54 @@
     "full_name": "remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide",
     "description": "On December 9, 2026, COL Group launched its Digital Culture Outbound Platform to pair IP with AI content creation and multilingual global distribution—see how web-novel, short-drama, and creator studios manage global AI tooling and promotion budgets with CoreGold.",
     "url": "https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide",
-    "stars": 73,
+    "stars": 77,
     "language": null,
-    "updated_at": "2026-12-16T08:50:50Z"
-  },
-  {
-    "name": "AiFrameGenerator",
-    "full_name": "bozsi-debug/AiFrameGenerator",
-    "description": "Real-time AI frame generation (RIFE) for any window on Windows. Runs locally on TensorRT or DirectML, up to 200 FPS.",
-    "url": "https://github.com/bozsi-debug/AiFrameGenerator",
-    "stars": 69,
-    "language": "C#",
-    "updated_at": "2026-12-16T08:38:03Z"
+    "updated_at": "2026-12-16T10:26:31Z"
   },
   {
     "name": "coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide",
     "full_name": "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide",
     "description": "麦肯锡全球研究院最新报告显示，AI 经济蕴含 12 万亿美元潜在价值，2026 年企业向 AI 编程工具投入约 340 亿美元且 AI 原生公司占据 96% 份额——深度拆解研发团队与独立开发者怎么用 CoreGold 虚拟卡 管好全栈 AI 编程工具与 API 预算。",
     "url": "https://github.com/montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide",
-    "stars": 68,
+    "stars": 72,
     "language": null,
-    "updated_at": "2026-12-16T08:52:05Z"
+    "updated_at": "2026-12-16T10:27:30Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide",
+    "full_name": "ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide",
+    "description": "谷歌推出轻量化个人小应用生成工具 Minis，对标 Muse、Dots 与 Grok Bot，人人都可快速捏出专属交互工具——深度拆解个人创作者与 AI 极客在体验海外轻量 AI 应用与底层接口时，怎么用 CoreGold 虚拟卡 稳过美区网关、防试用自动续费。",
+    "url": "https://github.com/ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide",
+    "stars": 71,
+    "language": null,
+    "updated_at": "2026-12-16T10:25:28Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide",
+    "full_name": "alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide",
+    "description": "2026 年 12 月 9 日，流媒体巨头 Spotify 宣布在加快 AI 产品与自动化推荐投入的同时精简组织架构——深度拆解海外影音玩家、音乐人与数字游民在订阅 Spotify、Netflix、YouTube Premium 及 AI 音频创作工具时，怎么用 CoreGold 虚拟卡 轻松完成跨区订阅。",
+    "url": "https://github.com/alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide",
+    "stars": 71,
+    "language": null,
+    "updated_at": "2026-12-16T10:25:48Z"
+  },
+  {
+    "name": "AiFrameGenerator",
+    "full_name": "bozsi-debug/AiFrameGenerator",
+    "description": "Real-time AI frame generation (RIFE) for any window on Windows. Runs locally on TensorRT or DirectML, up to 200 FPS.",
+    "url": "https://github.com/bozsi-debug/AiFrameGenerator",
+    "stars": 70,
+    "language": "C#",
+    "updated_at": "2026-12-16T14:42:49Z"
+  },
+  {
+    "name": "coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide",
+    "full_name": "kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide",
+    "description": "美国参议院民主党核心小组投票通过设立跨党派、两院制的 人工智能联合特别委员会——深度拆解面向北美及全球市场的出海 SaaS、独立站与跨境服务商在适应海外监管演进时，怎么用 CoreGold 虚拟卡 做好业务线财务隔离与账单留痕。",
+    "url": "https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide",
+    "stars": 70,
+    "language": null,
+    "updated_at": "2026-12-16T10:27:27Z"
   },
   {
     "name": "coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide",
@@ -61,32 +88,5 @@
     "stars": 67,
     "language": null,
     "updated_at": "2026-12-16T08:48:37Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide",
-    "full_name": "alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide",
-    "description": "2026 年 12 月 9 日，流媒体巨头 Spotify 宣布在加快 AI 产品与自动化推荐投入的同时精简组织架构——深度拆解海外影音玩家、音乐人与数字游民在订阅 Spotify、Netflix、YouTube Premium 及 AI 音频创作工具时，怎么用 CoreGold 虚拟卡 轻松完成跨区订阅。",
-    "url": "https://github.com/alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide",
-    "stars": 67,
-    "language": null,
-    "updated_at": "2026-12-16T08:50:03Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide",
-    "full_name": "ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide",
-    "description": "谷歌推出轻量化个人小应用生成工具 Minis，对标 Muse、Dots 与 Grok Bot，人人都可快速捏出专属交互工具——深度拆解个人创作者与 AI 极客在体验海外轻量 AI 应用与底层接口时，怎么用 CoreGold 虚拟卡 稳过美区网关、防试用自动续费。",
-    "url": "https://github.com/ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide",
-    "stars": 66,
-    "language": null,
-    "updated_at": "2026-12-16T08:50:23Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide",
-    "full_name": "kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide",
-    "description": "美国参议院民主党核心小组投票通过设立跨党派、两院制的 人工智能联合特别委员会——深度拆解面向北美及全球市场的出海 SaaS、独立站与跨境服务商在适应海外监管演进时，怎么用 CoreGold 虚拟卡 做好业务线财务隔离与账单留痕。",
-    "url": "https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide",
-    "stars": 66,
-    "language": null,
-    "updated_at": "2026-12-16T08:51:39Z"
   }
 ]
