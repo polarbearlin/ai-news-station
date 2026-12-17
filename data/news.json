@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-16 20:49:48",
+  "generated_at": "2026-12-17 04:51:02",
   "news": [
     {
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
       "source": "Hacker News",
-      "time": "2026-12-16 16:23",
-      "score": 216,
-      "comments": 94
-    },
-    {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "source": "Hacker News",
-      "time": "2026-12-16 15:19",
-      "score": 309,
-      "comments": 88
+      "time": "2026-12-16 23:02",
+      "score": 195,
+      "comments": 45
     }
   ]
 }
