@@ -13,18 +13,18 @@
     "full_name": "xuliang2024/lowb",
     "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
     "url": "https://github.com/xuliang2024/lowb",
-    "stars": 187,
+    "stars": 189,
     "language": "TypeScript",
-    "updated_at": "2026-12-17T14:25:34Z"
+    "updated_at": "2026-12-17T15:40:27Z"
   },
   {
     "name": "Open-Neon",
     "full_name": "kyegomez/Open-Neon",
     "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
     "url": "https://github.com/kyegomez/Open-Neon",
-    "stars": 87,
+    "stars": 96,
     "language": "Python",
-    "updated_at": "2026-12-17T14:32:28Z"
+    "updated_at": "2026-12-17T19:53:01Z"
   },
   {
     "name": "coregold-usdt-vcc-ai-green-energy-forecasting-compute-inclusion-billing-guide",
