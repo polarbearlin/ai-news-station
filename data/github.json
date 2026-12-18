@@ -4,18 +4,27 @@
     "full_name": "xuliang2024/lowb",
     "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
     "url": "https://github.com/xuliang2024/lowb",
-    "stars": 511,
+    "stars": 515,
     "language": "TypeScript",
-    "updated_at": "2026-12-18T14:42:00Z"
+    "updated_at": "2026-12-18T18:21:52Z"
+  },
+  {
+    "name": "fcode",
+    "full_name": "ftooling/fcode",
+    "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+    "url": "https://github.com/ftooling/fcode",
+    "stars": 176,
+    "language": "Rust",
+    "updated_at": "2026-12-18T16:15:14Z"
   },
   {
     "name": "Open-Neon",
     "full_name": "kyegomez/Open-Neon",
     "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
     "url": "https://github.com/kyegomez/Open-Neon",
-    "stars": 112,
+    "stars": 114,
     "language": "Python",
-    "updated_at": "2026-12-18T14:35:24Z"
+    "updated_at": "2026-12-18T16:55:58Z"
   },
   {
     "name": "ai-key-checker",
@@ -23,17 +32,35 @@
     "description": "Checks whether AI provider API keys are still valid. Windows, portable.",
     "url": "https://github.com/jaredfreellm/ai-key-checker",
     "stars": 104,
-    "language": "Batchfile",
-    "updated_at": "2026-12-18T14:38:07Z"
+    "language": "C#",
+    "updated_at": "2026-12-18T14:55:29Z"
+  },
+  {
+    "name": "best-ai-stocks",
+    "full_name": "bharinosha/best-ai-stocks",
+    "description": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
+    "url": "https://github.com/bharinosha/best-ai-stocks",
+    "stars": 102,
+    "language": "Python",
+    "updated_at": "2026-12-18T15:34:33Z"
   },
   {
     "name": "OpenDevv",
     "full_name": "AutonomOps/OpenDevv",
     "description": "The open-source Personal AI Software Engineer.",
     "url": "https://github.com/AutonomOps/OpenDevv",
-    "stars": 79,
+    "stars": 80,
     "language": "TypeScript",
-    "updated_at": "2026-12-18T11:33:48Z"
+    "updated_at": "2026-12-18T17:04:04Z"
+  },
+  {
+    "name": "ai-motion-studio",
+    "full_name": "gmidave/ai-motion-studio",
+    "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+    "url": "https://github.com/gmidave/ai-motion-studio",
+    "stars": 70,
+    "language": "Shell",
+    "updated_at": "2026-12-18T20:16:42Z"
   },
   {
     "name": "coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide",
@@ -61,32 +88,5 @@
     "stars": 61,
     "language": null,
     "updated_at": "2026-12-18T10:42:16Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide",
-    "full_name": "anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide",
-    "description": "2026 年 12 月 11 日 – 12 日，中国—印尼人工智能应用合作中心在雅加达正式启动，东南亚 AI 与跨境商业合作再提速——深度拆解东南亚出海电商、本地化团队与出境商务人士怎么用 CoreGold 虚拟卡 搞定软件订阅、海外投流与多币种消费。",
-    "url": "https://github.com/anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide",
-    "stars": 60,
-    "language": null,
-    "updated_at": "2026-12-18T10:41:44Z"
-  },
-  {
-    "name": "nostrface",
-    "full_name": "nostrface/nostrface",
-    "description": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
-    "url": "https://github.com/nostrface/nostrface",
-    "stars": 58,
-    "language": "TypeScript",
-    "updated_at": "2026-12-18T07:08:32Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
-    "full_name": "jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
-    "description": "在 Meta 准备限制 WhatsApp 第三方通用 AI 机器人接入前夕，热门 AI 智能体 Instinct 率先推出独立手机 App——深度拆解 AI 独立开发者与出海客服自动化团队在搭建独立应用与多渠道接口时，怎么用 CoreGold 虚拟卡 管好全栈账号",
-    "url": "https://github.com/jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
-    "stars": 57,
-    "language": null,
-    "updated_at": "2026-12-18T10:41:54Z"
   }
 ]
