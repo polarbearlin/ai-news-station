@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-12-17 20:19:12",
+  "generated_at": "2026-12-18 04:10:36",
   "news": [
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "Hacker News",
+      "time": "2026-12-17 06:42",
+      "score": 113,
+      "comments": 51
+    },
     {
       "title": "1Password autofill leaked name, email and partial card numbers",
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "source": "Hacker News",
       "time": "2026-12-17 17:43",
-      "score": 116,
-      "comments": 67
+      "score": 381,
+      "comments": 185
     }
   ]
 }
