@@ -1,29 +1,13 @@
 {
-  "generated_at": "2026-12-18 20:20:10",
+  "generated_at": "2026-12-19 04:04:20",
   "news": [
     {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
-      "time": "2026-12-18 16:04",
-      "score": 305,
-      "comments": 127
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "source": "Hacker News",
-      "time": "2026-12-18 16:15",
-      "score": 387,
-      "comments": 275
-    },
-    {
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "source": "Hacker News",
-      "time": "2026-12-18 18:48",
-      "score": 97,
-      "comments": 20
+      "time": "2026-12-18 23:17",
+      "score": 343,
+      "comments": 82
     }
   ]
 }
