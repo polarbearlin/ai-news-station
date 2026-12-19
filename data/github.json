@@ -4,36 +4,36 @@
     "full_name": "xuliang2024/lowb",
     "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
     "url": "https://github.com/xuliang2024/lowb",
-    "stars": 698,
+    "stars": 710,
     "language": "TypeScript",
-    "updated_at": "2026-12-19T13:52:07Z"
+    "updated_at": "2026-12-19T16:27:50Z"
   },
   {
     "name": "fcode",
     "full_name": "ftooling/fcode",
     "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
     "url": "https://github.com/ftooling/fcode",
-    "stars": 178,
+    "stars": 180,
     "language": "Rust",
-    "updated_at": "2026-12-19T08:56:02Z"
+    "updated_at": "2026-12-19T19:12:27Z"
   },
   {
     "name": "ai-motion-studio",
     "full_name": "gmidave/ai-motion-studio",
     "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
     "url": "https://github.com/gmidave/ai-motion-studio",
-    "stars": 158,
+    "stars": 176,
     "language": "Shell",
-    "updated_at": "2026-12-19T12:48:47Z"
+    "updated_at": "2026-12-19T19:10:02Z"
   },
   {
     "name": "Open-Neon",
     "full_name": "kyegomez/Open-Neon",
     "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
     "url": "https://github.com/kyegomez/Open-Neon",
-    "stars": 119,
+    "stars": 124,
     "language": "Python",
-    "updated_at": "2026-12-19T11:11:24Z"
+    "updated_at": "2026-12-19T18:06:55Z"
   },
   {
     "name": "ai-key-checker",
@@ -54,22 +54,31 @@
     "updated_at": "2026-12-18T15:34:33Z"
   },
   {
+    "name": "bim-skills",
+    "full_name": "chuongmep/bim-skills",
+    "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+    "url": "https://github.com/chuongmep/bim-skills",
+    "stars": 88,
+    "language": "Python",
+    "updated_at": "2026-12-19T16:35:32Z"
+  },
+  {
     "name": "OpenDevv",
     "full_name": "AutonomOps/OpenDevv",
     "description": "The open-source Personal AI Software Engineer.",
     "url": "https://github.com/AutonomOps/OpenDevv",
-    "stars": 81,
+    "stars": 82,
     "language": "TypeScript",
-    "updated_at": "2026-12-19T06:25:19Z"
+    "updated_at": "2026-12-19T18:52:10Z"
   },
   {
     "name": "perplexity",
     "full_name": "perplexityai/perplexity",
     "description": "Perplexity CLI: Computer in your terminal",
     "url": "https://github.com/perplexityai/perplexity",
-    "stars": 63,
+    "stars": 65,
     "language": null,
-    "updated_at": "2026-12-19T12:56:58Z"
+    "updated_at": "2026-12-19T17:27:09Z"
   },
   {
     "name": "coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
@@ -79,14 +88,5 @@
     "stars": 57,
     "language": null,
     "updated_at": "2026-12-18T10:41:54Z"
-  },
-  {
-    "name": "coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide",
-    "full_name": "lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide",
-    "description": "刚上线的 GPT-6.3 Astra 在复杂推理与代码基准测试上表现极其惊艳，甚至让部分私有测试集作者怀疑“见过考题”——深度拆解 AI 测评博主、模型选型架构师在高频跑分对比各家模型 API 时，怎么用 CoreGold 虚拟卡 锁死评测上限。",
-    "url": "https://github.com/lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide",
-    "stars": 57,
-    "language": null,
-    "updated_at": "2026-12-18T10:41:58Z"
   }
 ]
