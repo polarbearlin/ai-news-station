@@ -4,9 +4,18 @@
     "full_name": "xuliang2024/lowb",
     "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
     "url": "https://github.com/xuliang2024/lowb",
-    "stars": 743,
+    "stars": 800,
     "language": "TypeScript",
-    "updated_at": "2026-12-20T03:50:32Z"
+    "updated_at": "2026-12-20T09:53:00Z"
+  },
+  {
+    "name": "ai-motion-studio",
+    "full_name": "gmidave/ai-motion-studio",
+    "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+    "url": "https://github.com/gmidave/ai-motion-studio",
+    "stars": 202,
+    "language": "Shell",
+    "updated_at": "2026-12-20T09:39:02Z"
   },
   {
     "name": "best-ai-stocks",
@@ -18,31 +27,22 @@
     "updated_at": "2026-12-19T23:48:04Z"
   },
   {
-    "name": "ai-motion-studio",
-    "full_name": "gmidave/ai-motion-studio",
-    "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-    "url": "https://github.com/gmidave/ai-motion-studio",
-    "stars": 194,
-    "language": "Shell",
-    "updated_at": "2026-12-20T03:41:12Z"
-  },
-  {
     "name": "fcode",
     "full_name": "ftooling/fcode",
     "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
     "url": "https://github.com/ftooling/fcode",
-    "stars": 182,
+    "stars": 184,
     "language": "Rust",
-    "updated_at": "2026-12-20T03:02:50Z"
+    "updated_at": "2026-12-20T05:20:49Z"
   },
   {
     "name": "Open-Neon",
     "full_name": "kyegomez/Open-Neon",
     "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
     "url": "https://github.com/kyegomez/Open-Neon",
-    "stars": 127,
+    "stars": 129,
     "language": "Python",
-    "updated_at": "2026-12-20T03:49:38Z"
+    "updated_at": "2026-12-20T05:23:26Z"
   },
   {
     "name": "ai-stocks",
@@ -67,9 +67,9 @@
     "full_name": "chuongmep/bim-skills",
     "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
     "url": "https://github.com/chuongmep/bim-skills",
-    "stars": 90,
+    "stars": 91,
     "language": "Python",
-    "updated_at": "2026-12-20T00:06:01Z"
+    "updated_at": "2026-12-20T07:32:22Z"
   },
   {
     "name": "ClassMate",
@@ -87,6 +87,6 @@
     "url": "https://github.com/AutonomOps/OpenDevv",
     "stars": 83,
     "language": "TypeScript",
-    "updated_at": "2026-12-19T19:50:49Z"
+    "updated_at": "2026-12-20T08:46:21Z"
   }
 ]
