@@ -1,4 +1,45 @@
 {
-  "generated_at": "2026-12-20 23:06:15",
-  "news": []
+  "generated_at": "2026-12-21 04:15:04",
+  "news": [
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News",
+      "time": "2026-12-20 23:50",
+      "score": 564,
+      "comments": 273
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News",
+      "time": "2026-12-21 00:41",
+      "score": 287,
+      "comments": 81
+    },
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "Hacker News",
+      "time": "2026-12-21 01:58",
+      "score": 80,
+      "comments": 35
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News",
+      "time": "2026-12-21 01:30",
+      "score": 195,
+      "comments": 39
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News",
+      "time": "2026-12-21 00:50",
+      "score": 283,
+      "comments": 148
+    }
+  ]
 }
