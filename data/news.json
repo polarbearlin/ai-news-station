@@ -1,45 +1,37 @@
 {
-  "generated_at": "2026-12-21 04:15:04",
+  "generated_at": "2026-12-21 17:37:40",
   "news": [
     {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
       "source": "Hacker News",
-      "time": "2026-12-20 23:50",
-      "score": 564,
-      "comments": 273
+      "time": "2026-12-21 13:56",
+      "score": 214,
+      "comments": 58
     },
     {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "source": "Hacker News",
-      "time": "2026-12-21 00:41",
-      "score": 287,
-      "comments": 81
+      "time": "2026-12-21 16:49",
+      "score": 22,
+      "comments": 5
     },
     {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
       "source": "Hacker News",
-      "time": "2026-12-21 01:58",
-      "score": 80,
-      "comments": 35
+      "time": "2026-12-21 12:54",
+      "score": 209,
+      "comments": 70
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
       "source": "Hacker News",
-      "time": "2026-12-21 01:30",
-      "score": 195,
-      "comments": 39
-    },
-    {
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "source": "Hacker News",
-      "time": "2026-12-21 00:50",
-      "score": 283,
-      "comments": 148
+      "time": "2026-12-21 14:47",
+      "score": 702,
+      "comments": 302
     }
   ]
 }
