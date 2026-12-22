@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-22 01:58:01",
+  "generated_at": "2026-12-22 11:00:59",
   "news": [
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "source": "Hacker News",
-      "time": "2026-12-21 19:52",
-      "score": 442,
-      "comments": 49
+      "time": "2026-12-22 02:18",
+      "score": 730,
+      "comments": 318
     },
     {
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "source": "Hacker News",
       "time": "2026-12-22 00:09",
-      "score": 62,
-      "comments": 7
+      "score": 481,
+      "comments": 76
     },
     {
-      "title": "Apple Container",
-      "url": "https://github.com/apple/container",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
       "source": "Hacker News",
-      "time": "2026-12-21 23:42",
-      "score": 92,
-      "comments": 18
+      "time": "2026-12-21 19:52",
+      "score": 770,
+      "comments": 249
     }
   ]
 }

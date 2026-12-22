@@ -4,45 +4,36 @@
     "full_name": "xuliang2024/lowb",
     "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
     "url": "https://github.com/xuliang2024/lowb",
-    "stars": 877,
+    "stars": 956,
     "language": "TypeScript",
-    "updated_at": "2026-12-21T09:58:48Z"
+    "updated_at": "2026-12-22T10:57:41Z"
   },
   {
     "name": "ai-motion-studio",
     "full_name": "gmidave/ai-motion-studio",
     "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
     "url": "https://github.com/gmidave/ai-motion-studio",
-    "stars": 397,
+    "stars": 418,
     "language": "Shell",
-    "updated_at": "2026-12-22T01:42:02Z"
-  },
-  {
-    "name": "ai-stocks",
-    "full_name": "vunokfertoas/ai-stocks",
-    "description": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.",
-    "url": "https://github.com/vunokfertoas/ai-stocks",
-    "stars": 392,
-    "language": "Python",
-    "updated_at": "2026-12-21T17:52:24Z"
-  },
-  {
-    "name": "fcode",
-    "full_name": "ftooling/fcode",
-    "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-    "url": "https://github.com/ftooling/fcode",
-    "stars": 204,
-    "language": "Rust",
-    "updated_at": "2026-12-21T20:07:23Z"
+    "updated_at": "2026-12-22T10:52:42Z"
   },
   {
     "name": "ZeroKit",
     "full_name": "OskarGroth/ZeroKit",
     "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
     "url": "https://github.com/OskarGroth/ZeroKit",
-    "stars": 200,
+    "stars": 207,
     "language": "Swift",
-    "updated_at": "2026-12-22T01:46:37Z"
+    "updated_at": "2026-12-22T10:39:05Z"
+  },
+  {
+    "name": "fcode",
+    "full_name": "ftooling/fcode",
+    "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+    "url": "https://github.com/ftooling/fcode",
+    "stars": 205,
+    "language": "Rust",
+    "updated_at": "2026-12-22T08:20:23Z"
   },
   {
     "name": "best-ai-stocks",
@@ -63,13 +54,22 @@
     "updated_at": "2026-12-21T17:01:55Z"
   },
   {
+    "name": "developer-spotlight",
+    "full_name": "OpenSourceAds/developer-spotlight",
+    "description": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
+    "url": "https://github.com/OpenSourceAds/developer-spotlight",
+    "stars": 87,
+    "language": "Python",
+    "updated_at": "2026-12-22T10:53:01Z"
+  },
+  {
     "name": "perplexity",
     "full_name": "perplexityai/perplexity",
     "description": "Perplexity CLI: Computer in your terminal",
     "url": "https://github.com/perplexityai/perplexity",
-    "stars": 84,
+    "stars": 86,
     "language": null,
-    "updated_at": "2026-12-21T18:33:59Z"
+    "updated_at": "2026-12-22T04:09:00Z"
   },
   {
     "name": "ai-key-checker",
