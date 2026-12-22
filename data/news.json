@@ -1,37 +1,29 @@
 {
-  "generated_at": "2026-12-21 17:37:40",
+  "generated_at": "2026-12-22 01:58:01",
   "news": [
     {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
       "source": "Hacker News",
-      "time": "2026-12-21 13:56",
-      "score": 214,
-      "comments": 58
+      "time": "2026-12-21 19:52",
+      "score": 442,
+      "comments": 49
     },
     {
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "source": "Hacker News",
-      "time": "2026-12-21 16:49",
-      "score": 22,
-      "comments": 5
+      "time": "2026-12-22 00:09",
+      "score": 62,
+      "comments": 7
     },
     {
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "title": "Apple Container",
+      "url": "https://github.com/apple/container",
       "source": "Hacker News",
-      "time": "2026-12-21 12:54",
-      "score": 209,
-      "comments": 70
-    },
-    {
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "source": "Hacker News",
-      "time": "2026-12-21 14:47",
-      "score": 702,
-      "comments": 302
+      "time": "2026-12-21 23:42",
+      "score": 92,
+      "comments": 18
     }
   ]
 }

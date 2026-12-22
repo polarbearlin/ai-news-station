@@ -9,49 +9,40 @@
     "updated_at": "2026-12-21T09:58:48Z"
   },
   {
-    "name": "ai-stocks",
-    "full_name": "vunokfertoas/ai-stocks",
-    "description": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.",
-    "url": "https://github.com/vunokfertoas/ai-stocks",
-    "stars": 393,
-    "language": "Python",
-    "updated_at": "2026-12-21T09:20:41Z"
-  },
-  {
-    "name": "nextjs-app-router-kit",
-    "full_name": "lock2049/nextjs-app-router-kit",
-    "description": "Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-    "url": "https://github.com/lock2049/nextjs-app-router-kit",
-    "stars": 393,
-    "language": "JavaScript",
-    "updated_at": "2026-12-21T17:36:51Z"
-  },
-  {
-    "name": "docs-ai-kit",
-    "full_name": "embersocket/docs-ai-kit",
-    "description": "Production Agent Skills for Docs & Ai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-    "url": "https://github.com/embersocket/docs-ai-kit",
-    "stars": 393,
-    "language": "JavaScript",
-    "updated_at": "2026-12-21T17:37:19Z"
-  },
-  {
     "name": "ai-motion-studio",
     "full_name": "gmidave/ai-motion-studio",
     "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
     "url": "https://github.com/gmidave/ai-motion-studio",
-    "stars": 362,
+    "stars": 397,
     "language": "Shell",
-    "updated_at": "2026-12-21T17:33:45Z"
+    "updated_at": "2026-12-22T01:42:02Z"
+  },
+  {
+    "name": "ai-stocks",
+    "full_name": "vunokfertoas/ai-stocks",
+    "description": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.",
+    "url": "https://github.com/vunokfertoas/ai-stocks",
+    "stars": 392,
+    "language": "Python",
+    "updated_at": "2026-12-21T17:52:24Z"
   },
   {
     "name": "fcode",
     "full_name": "ftooling/fcode",
     "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
     "url": "https://github.com/ftooling/fcode",
-    "stars": 201,
+    "stars": 204,
     "language": "Rust",
-    "updated_at": "2026-12-21T16:14:07Z"
+    "updated_at": "2026-12-21T20:07:23Z"
+  },
+  {
+    "name": "ZeroKit",
+    "full_name": "OskarGroth/ZeroKit",
+    "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+    "url": "https://github.com/OskarGroth/ZeroKit",
+    "stars": 200,
+    "language": "Swift",
+    "updated_at": "2026-12-22T01:46:37Z"
   },
   {
     "name": "best-ai-stocks",
@@ -63,30 +54,39 @@
     "updated_at": "2026-12-21T09:20:36Z"
   },
   {
-    "name": "ZeroKit",
-    "full_name": "OskarGroth/ZeroKit",
-    "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-    "url": "https://github.com/OskarGroth/ZeroKit",
-    "stars": 185,
-    "language": "Swift",
-    "updated_at": "2026-12-21T17:28:49Z"
+    "name": "bim-skills",
+    "full_name": "chuongmep/bim-skills",
+    "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+    "url": "https://github.com/chuongmep/bim-skills",
+    "stars": 96,
+    "language": "Python",
+    "updated_at": "2026-12-21T17:01:55Z"
   },
   {
-    "name": "Open-Neon",
-    "full_name": "kyegomez/Open-Neon",
-    "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
-    "url": "https://github.com/kyegomez/Open-Neon",
-    "stars": 132,
-    "language": "Python",
-    "updated_at": "2026-12-21T06:24:50Z"
+    "name": "perplexity",
+    "full_name": "perplexityai/perplexity",
+    "description": "Perplexity CLI: Computer in your terminal",
+    "url": "https://github.com/perplexityai/perplexity",
+    "stars": 84,
+    "language": null,
+    "updated_at": "2026-12-21T18:33:59Z"
   },
   {
     "name": "ai-key-checker",
     "full_name": "jaredfreellm/ai-key-checker",
     "description": "Checks whether AI provider API keys are still valid. Windows, portable.",
     "url": "https://github.com/jaredfreellm/ai-key-checker",
-    "stars": 104,
+    "stars": 80,
     "language": "C#",
-    "updated_at": "2026-12-18T14:55:29Z"
+    "updated_at": "2026-12-21T23:54:00Z"
+  },
+  {
+    "name": "kyrone",
+    "full_name": "kyronelabs/kyrone",
+    "description": "The touchstone for AI models: checks that the model behind an AI API is the one you pay for. Verdicts on Robinhood Chain.",
+    "url": "https://github.com/kyronelabs/kyrone",
+    "stars": 52,
+    "language": "JavaScript",
+    "updated_at": "2026-12-21T15:35:28Z"
   }
 ]
