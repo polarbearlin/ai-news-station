@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-22 18:49:20",
+  "generated_at": "2026-12-23 00:10:51",
   "news": [
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News",
       "time": "2026-12-22 15:58",
-      "score": 664,
-      "comments": 128
+      "score": 1239,
+      "comments": 252
     },
     {
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "source": "Hacker News",
-      "time": "2026-12-22 17:56",
-      "score": 115,
-      "comments": 43
+      "time": "2026-12-22 19:28",
+      "score": 304,
+      "comments": 100
     }
   ]
 }

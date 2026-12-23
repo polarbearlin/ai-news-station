@@ -1,21 +1,12 @@
 [
   {
-    "name": "lowb",
-    "full_name": "xuliang2024/lowb",
-    "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-    "url": "https://github.com/xuliang2024/lowb",
-    "stars": 1014,
-    "language": "TypeScript",
-    "updated_at": "2026-12-22T17:30:48Z"
-  },
-  {
     "name": "ai-motion-studio",
     "full_name": "gmidave/ai-motion-studio",
     "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
     "url": "https://github.com/gmidave/ai-motion-studio",
-    "stars": 431,
+    "stars": 447,
     "language": "Shell",
-    "updated_at": "2026-12-22T18:31:41Z"
+    "updated_at": "2026-12-22T23:27:50Z"
   },
   {
     "name": "fcode",
@@ -31,27 +22,18 @@
     "full_name": "OskarGroth/ZeroKit",
     "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
     "url": "https://github.com/OskarGroth/ZeroKit",
-    "stars": 211,
+    "stars": 212,
     "language": "Swift",
-    "updated_at": "2026-12-22T15:35:31Z"
+    "updated_at": "2026-12-22T21:50:05Z"
   },
   {
-    "name": "bim-skills",
-    "full_name": "chuongmep/bim-skills",
-    "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-    "url": "https://github.com/chuongmep/bim-skills",
-    "stars": 96,
+    "name": "ai-character",
+    "full_name": "hawerjamon/ai-character",
+    "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
+    "url": "https://github.com/hawerjamon/ai-character",
+    "stars": 176,
     "language": "Python",
-    "updated_at": "2026-12-21T17:01:55Z"
-  },
-  {
-    "name": "perplexity",
-    "full_name": "perplexityai/perplexity",
-    "description": "Perplexity CLI: Computer in your terminal",
-    "url": "https://github.com/perplexityai/perplexity",
-    "stars": 88,
-    "language": null,
-    "updated_at": "2026-12-22T15:35:08Z"
+    "updated_at": "2026-12-22T20:47:52Z"
   },
   {
     "name": "ai-key-checker",
@@ -63,30 +45,48 @@
     "updated_at": "2026-12-22T16:09:31Z"
   },
   {
-    "name": "coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide",
-    "full_name": "mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide",
-    "description": "On December 15, 2026, Google launched Gemini Decision 2—a specialized model outputting calibrated 0-to-1 probabilities for e-commerce ranking, compliance checks, and browser-agent actions; see how builders and sellers structure production vs. staging billing with CoreGold.",
-    "url": "https://github.com/mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide",
-    "stars": 49,
-    "language": null,
-    "updated_at": "2026-12-22T10:24:31Z"
+    "name": "desktop-app",
+    "full_name": "vunokfertoas/desktop-app",
+    "description": "Turn any website into a lightweight desktop app config — window size, tray, shortcuts and build command — with the Desktop App CLI. Try the live window configurator.",
+    "url": "https://github.com/vunokfertoas/desktop-app",
+    "stars": 67,
+    "language": "Python",
+    "updated_at": "2026-12-22T21:13:38Z"
   },
   {
-    "name": "coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide",
-    "full_name": "dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide",
-    "description": "Following December 15, 2026 reports that NVIDIA paused shipments of several AI GPU models to China, developers and AI startups are leaning more heavily on global cloud compute and frontier APIs—see how CoreGold unlocks instant US-issued virtual cards funded via USDT (TRC20).",
-    "url": "https://github.com/dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide",
-    "stars": 49,
-    "language": null,
-    "updated_at": "2026-12-22T10:24:57Z"
+    "name": "image-generation",
+    "full_name": "zaserbinomk/image-generation",
+    "description": "Pick a diffusion stack, tune steps/CFG/seed presets and export a reproducible image generation params card with the Image Generation CLI — live parameter lab.",
+    "url": "https://github.com/zaserbinomk/image-generation",
+    "stars": 66,
+    "language": "Python",
+    "updated_at": "2026-12-22T21:17:19Z"
   },
   {
-    "name": "coregold-usdt-vcc-beginner-guide-safe-ai-agents-budget-controls",
-    "full_name": "geraldtrure-create/coregold-usdt-vcc-beginner-guide-safe-ai-agents-budget-controls",
-    "description": "Cisco committed $9 million on December 15–16, 2026 to advance reliable Agentic AI—if you are a beginner experimenting with AI agents, browser bots, or automation tools, learn how to use CoreGold virtual cards as your personal safety net.",
-    "url": "https://github.com/geraldtrure-create/coregold-usdt-vcc-beginner-guide-safe-ai-agents-budget-controls",
-    "stars": 46,
-    "language": null,
-    "updated_at": "2026-12-22T10:26:05Z"
+    "name": "codex",
+    "full_name": "joranemla/codex",
+    "description": "Inspect codex skills, score an inventory built from a bundled CSV and generate task harness templates with the Codex CLI. Try the live skill table and harness builder.",
+    "url": "https://github.com/joranemla/codex",
+    "stars": 63,
+    "language": "Python",
+    "updated_at": "2026-12-22T21:15:34Z"
+  },
+  {
+    "name": "ai-image",
+    "full_name": "bharinosha/ai-image",
+    "description": "Build sharper ai image prompts with the AI Image CLI: aspect-ratio presets (1:1, 16:9, 4:5, 9:16), a prompt structure linter and exportable prompt packs. Try the live builder.",
+    "url": "https://github.com/bharinosha/ai-image",
+    "stars": 62,
+    "language": "Python",
+    "updated_at": "2026-12-22T21:16:26Z"
+  },
+  {
+    "name": "ai-video",
+    "full_name": "khang99kl/ai-video",
+    "description": "Turn one topic into an ai video shot list, scene prompts and an exportable storyboard CSV with this pure-Python CLI. No API key — try the live storyboard timeline.",
+    "url": "https://github.com/khang99kl/ai-video",
+    "stars": 62,
+    "language": "Python",
+    "updated_at": "2026-12-22T21:14:51Z"
   }
 ]
