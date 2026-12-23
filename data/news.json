@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-12-23 18:43:15",
+  "generated_at": "2026-12-23 23:57:39",
   "news": [
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "time": "2026-12-23 17:46",
-      "score": 33,
-      "comments": 11
+      "score": 308,
+      "comments": 150
     },
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News",
-      "time": "2026-12-23 13:43",
-      "score": 236,
-      "comments": 59
-    },
-    {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "source": "Hacker News",
-      "time": "2026-12-23 13:19",
-      "score": 504,
-      "comments": 151
+      "time": "2026-12-23 19:56",
+      "score": 97,
+      "comments": 51
     }
   ]
 }

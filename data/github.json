@@ -4,9 +4,9 @@
     "full_name": "gmidave/ai-motion-studio",
     "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
     "url": "https://github.com/gmidave/ai-motion-studio",
-    "stars": 483,
+    "stars": 493,
     "language": "Shell",
-    "updated_at": "2026-12-23T17:24:42Z"
+    "updated_at": "2026-12-23T23:57:23Z"
   },
   {
     "name": "fcode",
@@ -22,9 +22,9 @@
     "full_name": "OskarGroth/ZeroKit",
     "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
     "url": "https://github.com/OskarGroth/ZeroKit",
-    "stars": 220,
+    "stars": 233,
     "language": "Swift",
-    "updated_at": "2026-12-23T17:23:26Z"
+    "updated_at": "2026-12-23T23:35:07Z"
   },
   {
     "name": "ai-character",
@@ -40,18 +40,9 @@
     "full_name": "charles-grove/grove",
     "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
     "url": "https://github.com/charles-grove/grove",
-    "stars": 110,
+    "stars": 111,
     "language": "TypeScript",
-    "updated_at": "2026-12-23T16:58:17Z"
-  },
-  {
-    "name": "ai-key-checker",
-    "full_name": "jaredfreellm/ai-key-checker",
-    "description": "Checks whether AI provider API keys are still valid. Windows, portable.",
-    "url": "https://github.com/jaredfreellm/ai-key-checker",
-    "stars": 80,
-    "language": "C#",
-    "updated_at": "2026-12-22T16:09:31Z"
+    "updated_at": "2026-12-23T22:35:30Z"
   },
   {
     "name": "image-generation",
@@ -88,5 +79,14 @@
     "stars": 62,
     "language": "Python",
     "updated_at": "2026-12-22T21:16:26Z"
+  },
+  {
+    "name": "ai-video",
+    "full_name": "khang99kl/ai-video",
+    "description": "Turn one topic into an ai video shot list, scene prompts and an exportable storyboard CSV with this pure-Python CLI. No API key — try the live storyboard timeline.",
+    "url": "https://github.com/khang99kl/ai-video",
+    "stars": 62,
+    "language": "Python",
+    "updated_at": "2026-12-22T21:14:51Z"
   }
 ]
