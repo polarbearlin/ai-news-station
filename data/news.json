@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-12-24 15:27:46",
+  "generated_at": "2026-12-24 21:02:42",
   "news": [
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
-      "time": "2026-12-24 11:33",
-      "score": 504,
-      "comments": 313
+      "time": "2026-12-23 19:17",
+      "score": 509,
+      "comments": 214
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "time": "2026-12-24 20:02",
+      "score": 91,
+      "comments": 29
     }
   ]
 }
