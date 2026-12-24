@@ -1,12 +1,39 @@
 [
   {
+    "name": "deepseek-pojia",
+    "full_name": "zeeekh35k/deepseek-pojia",
+    "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+    "url": "https://github.com/zeeekh35k/deepseek-pojia",
+    "stars": 551,
+    "language": "Python",
+    "updated_at": "2026-12-24T13:19:22Z"
+  },
+  {
     "name": "ZeroKit",
     "full_name": "OskarGroth/ZeroKit",
     "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
     "url": "https://github.com/OskarGroth/ZeroKit",
-    "stars": 243,
+    "stars": 265,
     "language": "Swift",
-    "updated_at": "2026-12-24T05:29:42Z"
+    "updated_at": "2026-12-24T15:06:06Z"
+  },
+  {
+    "name": "deepseek-harness-pojia",
+    "full_name": "bharinosha/deepseek-harness-pojia",
+    "description": "DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+    "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+    "stars": 254,
+    "language": "Python",
+    "updated_at": "2026-12-24T11:53:15Z"
+  },
+  {
+    "name": "gpt-pojia",
+    "full_name": "hawerjamon/gpt-pojia",
+    "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+    "url": "https://github.com/hawerjamon/gpt-pojia",
+    "stars": 186,
+    "language": "Python",
+    "updated_at": "2026-12-24T10:56:35Z"
   },
   {
     "name": "ai-character",
@@ -18,6 +45,42 @@
     "updated_at": "2026-12-24T03:58:34Z"
   },
   {
+    "name": "codex-pojia",
+    "full_name": "casoukmilert/codex-pojia",
+    "description": "codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+    "url": "https://github.com/casoukmilert/codex-pojia",
+    "stars": 129,
+    "language": "Python",
+    "updated_at": "2026-12-24T10:56:47Z"
+  },
+  {
+    "name": "fanzhongli-pojia",
+    "full_name": "yyexee/fanzhongli-pojia",
+    "description": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。",
+    "url": "https://github.com/yyexee/fanzhongli-pojia",
+    "stars": 122,
+    "language": "Python",
+    "updated_at": "2026-12-24T07:00:38Z"
+  },
+  {
+    "name": "antigravity-pojia",
+    "full_name": "khang99kl/antigravity-pojia",
+    "description": "Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。",
+    "url": "https://github.com/khang99kl/antigravity-pojia",
+    "stars": 120,
+    "language": "Python",
+    "updated_at": "2026-12-24T07:00:37Z"
+  },
+  {
+    "name": "claude-pojia",
+    "full_name": "binkljinokef/claude-pojia",
+    "description": "Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。",
+    "url": "https://github.com/binkljinokef/claude-pojia",
+    "stars": 116,
+    "language": "Python",
+    "updated_at": "2026-12-24T07:00:56Z"
+  },
+  {
     "name": "grove",
     "full_name": "charles-grove/grove",
     "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
@@ -25,68 +88,5 @@
     "stars": 111,
     "language": "TypeScript",
     "updated_at": "2026-12-23T22:35:30Z"
-  },
-  {
-    "name": "image-generation",
-    "full_name": "zaserbinomk/image-generation",
-    "description": "Pick a diffusion stack, tune steps/CFG/seed presets and export a reproducible image generation params card with the Image Generation CLI — live parameter lab.",
-    "url": "https://github.com/zaserbinomk/image-generation",
-    "stars": 66,
-    "language": "Python",
-    "updated_at": "2026-12-22T21:17:19Z"
-  },
-  {
-    "name": "desktop-app",
-    "full_name": "vunokfertoas/desktop-app",
-    "description": "Turn any website into a lightweight desktop app config — window size, tray, shortcuts and build command — with the Desktop App CLI. Try the live window configurator.",
-    "url": "https://github.com/vunokfertoas/desktop-app",
-    "stars": 66,
-    "language": "Python",
-    "updated_at": "2026-12-23T01:06:20Z"
-  },
-  {
-    "name": "codex",
-    "full_name": "joranemla/codex",
-    "description": "Inspect codex skills, score an inventory built from a bundled CSV and generate task harness templates with the Codex CLI. Try the live skill table and harness builder.",
-    "url": "https://github.com/joranemla/codex",
-    "stars": 63,
-    "language": "Python",
-    "updated_at": "2026-12-22T21:15:34Z"
-  },
-  {
-    "name": "ai-video",
-    "full_name": "khang99kl/ai-video",
-    "description": "Turn one topic into an ai video shot list, scene prompts and an exportable storyboard CSV with this pure-Python CLI. No API key — try the live storyboard timeline.",
-    "url": "https://github.com/khang99kl/ai-video",
-    "stars": 62,
-    "language": "Python",
-    "updated_at": "2026-12-22T21:14:51Z"
-  },
-  {
-    "name": "ai-image",
-    "full_name": "bharinosha/ai-image",
-    "description": "Build sharper ai image prompts with the AI Image CLI: aspect-ratio presets (1:1, 16:9, 4:5, 9:16), a prompt structure linter and exportable prompt packs. Try the live builder.",
-    "url": "https://github.com/bharinosha/ai-image",
-    "stars": 62,
-    "language": "Python",
-    "updated_at": "2026-12-22T21:16:26Z"
-  },
-  {
-    "name": "ai-agents",
-    "full_name": "yyexee/ai-agents",
-    "description": "Compare ai agents frameworks on autonomy, tools, memory and cost, and pick a stack for your task. Live ranking table built from the AI Agents bundled CSV snapshot.",
-    "url": "https://github.com/yyexee/ai-agents",
-    "stars": 61,
-    "language": "Python",
-    "updated_at": "2026-12-22T21:16:01Z"
-  },
-  {
-    "name": "mcp",
-    "full_name": "biomklfasery/mcp",
-    "description": "Browse an mcp server catalog from a bundled CSV, score entries and generate client config snippets for Claude Desktop, Cursor, VS Code and Cline with the MCP CLI.",
-    "url": "https://github.com/biomklfasery/mcp",
-    "stars": 60,
-    "language": "Python",
-    "updated_at": "2026-12-22T21:14:16Z"
   }
 ]
