@@ -1,39 +1,21 @@
 [
   {
-    "name": "ai-motion-studio",
-    "full_name": "gmidave/ai-motion-studio",
-    "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-    "url": "https://github.com/gmidave/ai-motion-studio",
-    "stars": 493,
-    "language": "Shell",
-    "updated_at": "2026-12-23T23:57:23Z"
-  },
-  {
-    "name": "fcode",
-    "full_name": "ftooling/fcode",
-    "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-    "url": "https://github.com/ftooling/fcode",
-    "stars": 349,
-    "language": "Rust",
-    "updated_at": "2026-12-23T00:46:52Z"
-  },
-  {
     "name": "ZeroKit",
     "full_name": "OskarGroth/ZeroKit",
     "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
     "url": "https://github.com/OskarGroth/ZeroKit",
-    "stars": 233,
+    "stars": 243,
     "language": "Swift",
-    "updated_at": "2026-12-23T23:35:07Z"
+    "updated_at": "2026-12-24T05:29:42Z"
   },
   {
     "name": "ai-character",
     "full_name": "hawerjamon/ai-character",
     "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
     "url": "https://github.com/hawerjamon/ai-character",
-    "stars": 175,
+    "stars": 176,
     "language": "Python",
-    "updated_at": "2026-12-23T01:07:58Z"
+    "updated_at": "2026-12-24T03:58:34Z"
   },
   {
     "name": "grove",
@@ -72,6 +54,15 @@
     "updated_at": "2026-12-22T21:15:34Z"
   },
   {
+    "name": "ai-video",
+    "full_name": "khang99kl/ai-video",
+    "description": "Turn one topic into an ai video shot list, scene prompts and an exportable storyboard CSV with this pure-Python CLI. No API key — try the live storyboard timeline.",
+    "url": "https://github.com/khang99kl/ai-video",
+    "stars": 62,
+    "language": "Python",
+    "updated_at": "2026-12-22T21:14:51Z"
+  },
+  {
     "name": "ai-image",
     "full_name": "bharinosha/ai-image",
     "description": "Build sharper ai image prompts with the AI Image CLI: aspect-ratio presets (1:1, 16:9, 4:5, 9:16), a prompt structure linter and exportable prompt packs. Try the live builder.",
@@ -81,12 +72,21 @@
     "updated_at": "2026-12-22T21:16:26Z"
   },
   {
-    "name": "ai-video",
-    "full_name": "khang99kl/ai-video",
-    "description": "Turn one topic into an ai video shot list, scene prompts and an exportable storyboard CSV with this pure-Python CLI. No API key — try the live storyboard timeline.",
-    "url": "https://github.com/khang99kl/ai-video",
-    "stars": 62,
+    "name": "ai-agents",
+    "full_name": "yyexee/ai-agents",
+    "description": "Compare ai agents frameworks on autonomy, tools, memory and cost, and pick a stack for your task. Live ranking table built from the AI Agents bundled CSV snapshot.",
+    "url": "https://github.com/yyexee/ai-agents",
+    "stars": 61,
     "language": "Python",
-    "updated_at": "2026-12-22T21:14:51Z"
+    "updated_at": "2026-12-22T21:16:01Z"
+  },
+  {
+    "name": "mcp",
+    "full_name": "biomklfasery/mcp",
+    "description": "Browse an mcp server catalog from a bundled CSV, score entries and generate client config snippets for Claude Desktop, Cursor, VS Code and Cline with the MCP CLI.",
+    "url": "https://github.com/biomklfasery/mcp",
+    "stars": 60,
+    "language": "Python",
+    "updated_at": "2026-12-22T21:14:16Z"
   }
 ]

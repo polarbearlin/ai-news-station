@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-23 23:57:39",
+  "generated_at": "2026-12-24 05:42:39",
   "news": [
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "time": "2026-12-23 17:46",
-      "score": 308,
-      "comments": 150
-    },
-    {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "source": "Hacker News",
-      "time": "2026-12-23 19:56",
-      "score": 97,
-      "comments": 51
+      "score": 394,
+      "comments": 179
     }
   ]
 }
