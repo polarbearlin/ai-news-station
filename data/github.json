@@ -4,89 +4,89 @@
     "full_name": "zeeekh35k/deepseek-pojia",
     "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 560,
+    "stars": 662,
     "language": "Python",
-    "updated_at": "2026-12-25T14:31:54Z"
+    "updated_at": "2026-12-25T18:43:18Z"
   },
   {
     "name": "deepseek-harness-pojia",
     "full_name": "bharinosha/deepseek-harness-pojia",
     "description": "DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
     "url": "https://github.com/bharinosha/deepseek-harness-pojia",
-    "stars": 253,
+    "stars": 351,
     "language": "Python",
-    "updated_at": "2026-12-24T17:02:44Z"
+    "updated_at": "2026-12-25T18:50:09Z"
   },
   {
     "name": "gpt-pojia",
     "full_name": "hawerjamon/gpt-pojia",
     "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "url": "https://github.com/hawerjamon/gpt-pojia",
-    "stars": 186,
+    "stars": 283,
     "language": "Python",
-    "updated_at": "2026-12-24T10:56:35Z"
+    "updated_at": "2026-12-25T18:59:23Z"
   },
   {
     "name": "ai-character",
     "full_name": "hawerjamon/ai-character",
     "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
     "url": "https://github.com/hawerjamon/ai-character",
-    "stars": 176,
+    "stars": 274,
     "language": "Python",
-    "updated_at": "2026-12-24T03:58:34Z"
+    "updated_at": "2026-12-25T18:48:28Z"
   },
   {
     "name": "codex-pojia",
     "full_name": "casoukmilert/codex-pojia",
     "description": "codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "url": "https://github.com/casoukmilert/codex-pojia",
-    "stars": 129,
+    "stars": 225,
     "language": "Python",
-    "updated_at": "2026-12-24T10:56:47Z"
-  },
-  {
-    "name": "fanzhongli-pojia",
-    "full_name": "yyexee/fanzhongli-pojia",
-    "description": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。",
-    "url": "https://github.com/yyexee/fanzhongli-pojia",
-    "stars": 123,
-    "language": "Python",
-    "updated_at": "2026-12-25T07:45:27Z"
+    "updated_at": "2026-12-25T18:59:13Z"
   },
   {
     "name": "antigravity-pojia",
     "full_name": "khang99kl/antigravity-pojia",
     "description": "Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。",
     "url": "https://github.com/khang99kl/antigravity-pojia",
-    "stars": 120,
+    "stars": 219,
     "language": "Python",
-    "updated_at": "2026-12-24T07:00:37Z"
+    "updated_at": "2026-12-25T18:48:33Z"
+  },
+  {
+    "name": "fanzhongli-pojia",
+    "full_name": "yyexee/fanzhongli-pojia",
+    "description": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。",
+    "url": "https://github.com/yyexee/fanzhongli-pojia",
+    "stars": 218,
+    "language": "Python",
+    "updated_at": "2026-12-25T18:59:14Z"
   },
   {
     "name": "claude-pojia",
     "full_name": "binkljinokef/claude-pojia",
     "description": "Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。",
     "url": "https://github.com/binkljinokef/claude-pojia",
-    "stars": 118,
+    "stars": 217,
     "language": "Python",
-    "updated_at": "2026-12-25T07:45:31Z"
+    "updated_at": "2026-12-25T18:49:40Z"
   },
   {
-    "name": "grove",
-    "full_name": "charles-grove/grove",
-    "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
-    "url": "https://github.com/charles-grove/grove",
-    "stars": 112,
-    "language": "TypeScript",
-    "updated_at": "2026-12-25T12:03:00Z"
+    "name": "image-generation",
+    "full_name": "zaserbinomk/image-generation",
+    "description": "Pick a diffusion stack, tune steps/CFG/seed presets and export a reproducible image generation params card with the Image Generation CLI — live parameter lab.",
+    "url": "https://github.com/zaserbinomk/image-generation",
+    "stars": 164,
+    "language": "Python",
+    "updated_at": "2026-12-25T18:59:16Z"
   },
   {
-    "name": "AetherHub",
-    "full_name": "mingzi206-gh/AetherHub",
-    "description": "Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.",
-    "url": "https://github.com/mingzi206-gh/AetherHub",
-    "stars": 91,
+    "name": "medusa",
+    "full_name": "vunokfertoas/medusa",
+    "description": "medusa — adapted from a trending project",
+    "url": "https://github.com/vunokfertoas/medusa",
+    "stars": 163,
     "language": "Python",
-    "updated_at": "2026-12-25T15:03:00Z"
+    "updated_at": "2026-12-25T18:48:42Z"
   }
 ]
