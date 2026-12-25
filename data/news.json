@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-25 04:51:43",
+  "generated_at": "2026-12-25 15:29:30",
   "news": [
+    {
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News",
+      "time": "2026-12-25 13:35",
+      "score": 226,
+      "comments": 63
+    },
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "time": "2026-12-23 19:17",
-      "score": 1241,
-      "comments": 427
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "source": "Hacker News",
-      "time": "2026-12-24 21:42",
-      "score": 206,
-      "comments": 66
+      "score": 1786,
+      "comments": 629
     }
   ]
 }
