@@ -4,36 +4,9 @@
     "full_name": "zeeekh35k/deepseek-pojia",
     "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 550,
+    "stars": 551,
     "language": "Python",
-    "updated_at": "2026-12-24T17:02:43Z"
-  },
-  {
-    "name": "strix",
-    "full_name": "binkljinokef/strix",
-    "description": "strix — adapted from a trending project",
-    "url": "https://github.com/binkljinokef/strix",
-    "stars": 502,
-    "language": "Python",
-    "updated_at": "2026-12-24T20:11:29Z"
-  },
-  {
-    "name": "firecrawl",
-    "full_name": "zeeekh35k/firecrawl",
-    "description": "firecrawl — adapted from a trending project",
-    "url": "https://github.com/zeeekh35k/firecrawl",
-    "stars": 491,
-    "language": "Python",
-    "updated_at": "2026-12-24T20:11:37Z"
-  },
-  {
-    "name": "ZeroKit",
-    "full_name": "OskarGroth/ZeroKit",
-    "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-    "url": "https://github.com/OskarGroth/ZeroKit",
-    "stars": 270,
-    "language": "Swift",
-    "updated_at": "2026-12-24T19:40:39Z"
+    "updated_at": "2026-12-25T04:39:40Z"
   },
   {
     "name": "deepseek-harness-pojia",
@@ -88,5 +61,32 @@
     "stars": 120,
     "language": "Python",
     "updated_at": "2026-12-24T07:00:37Z"
+  },
+  {
+    "name": "claude-pojia",
+    "full_name": "binkljinokef/claude-pojia",
+    "description": "Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。",
+    "url": "https://github.com/binkljinokef/claude-pojia",
+    "stars": 117,
+    "language": "Python",
+    "updated_at": "2026-12-24T19:19:04Z"
+  },
+  {
+    "name": "grove",
+    "full_name": "charles-grove/grove",
+    "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
+    "url": "https://github.com/charles-grove/grove",
+    "stars": 111,
+    "language": "TypeScript",
+    "updated_at": "2026-12-23T22:35:30Z"
+  },
+  {
+    "name": "AetherHub",
+    "full_name": "mingzi206-gh/AetherHub",
+    "description": "Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.",
+    "url": "https://github.com/mingzi206-gh/AetherHub",
+    "stars": 80,
+    "language": "Python",
+    "updated_at": "2026-12-25T04:44:27Z"
   }
 ]

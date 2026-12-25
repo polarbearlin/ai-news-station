@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-24 21:02:42",
+  "generated_at": "2026-12-25 04:51:43",
   "news": [
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "time": "2026-12-23 19:17",
-      "score": 509,
-      "comments": 214
+      "score": 1241,
+      "comments": 427
     },
     {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
       "source": "Hacker News",
-      "time": "2026-12-24 20:02",
-      "score": 91,
-      "comments": 29
+      "time": "2026-12-24 21:42",
+      "score": 206,
+      "comments": 66
     }
   ]
 }
