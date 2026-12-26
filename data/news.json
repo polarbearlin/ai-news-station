@@ -1,21 +1,29 @@
 {
-  "generated_at": "2026-12-25 21:07:29",
+  "generated_at": "2026-12-26 04:48:55",
   "news": [
     {
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "source": "Hacker News",
       "time": "2026-12-25 18:32",
-      "score": 29,
-      "comments": 0
+      "score": 146,
+      "comments": 13
     },
     {
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "source": "Hacker News",
-      "time": "2026-12-25 13:35",
-      "score": 504,
-      "comments": 172
+      "time": "2026-12-25 23:17",
+      "score": 142,
+      "comments": 88
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "Hacker News",
+      "time": "2026-12-25 20:26",
+      "score": 144,
+      "comments": 75
     }
   ]
 }
