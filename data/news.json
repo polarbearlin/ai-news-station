@@ -1,29 +1,13 @@
 {
-  "generated_at": "2026-12-26 04:48:55",
+  "generated_at": "2026-12-26 14:42:27",
   "news": [
     {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
       "source": "Hacker News",
-      "time": "2026-12-25 18:32",
-      "score": 146,
-      "comments": 13
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News",
-      "time": "2026-12-25 23:17",
-      "score": 142,
-      "comments": 88
-    },
-    {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "source": "Hacker News",
-      "time": "2026-12-25 20:26",
-      "score": 144,
-      "comments": 75
+      "time": "2026-12-26 13:05",
+      "score": 92,
+      "comments": 38
     }
   ]
 }
