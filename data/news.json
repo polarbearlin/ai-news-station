@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-26 14:42:27",
+  "generated_at": "2026-12-26 19:56:31",
   "news": [
     {
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "time": "2026-12-26 13:05",
-      "score": 92,
-      "comments": 38
+      "time": "2026-12-26 16:19",
+      "score": 446,
+      "comments": 170
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Hacker News",
+      "time": "2026-12-26 17:35",
+      "score": 71,
+      "comments": 20
+    },
+    {
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "source": "Hacker News",
+      "time": "2026-12-26 06:07",
+      "score": 86,
+      "comments": 7
     }
   ]
 }

@@ -4,9 +4,9 @@
     "full_name": "zeeekh35k/deepseek-pojia",
     "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 680,
+    "stars": 686,
     "language": "Python",
-    "updated_at": "2026-12-26T13:56:02Z"
+    "updated_at": "2026-12-26T19:50:13Z"
   },
   {
     "name": "deepseek-harness-pojia",
@@ -22,9 +22,9 @@
     "full_name": "hawerjamon/gpt-pojia",
     "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "url": "https://github.com/hawerjamon/gpt-pojia",
-    "stars": 284,
+    "stars": 288,
     "language": "Python",
-    "updated_at": "2026-12-26T06:42:52Z"
+    "updated_at": "2026-12-26T18:20:47Z"
   },
   {
     "name": "ai-character",
@@ -40,9 +40,9 @@
     "full_name": "casoukmilert/codex-pojia",
     "description": "codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "url": "https://github.com/casoukmilert/codex-pojia",
-    "stars": 225,
+    "stars": 226,
     "language": "Python",
-    "updated_at": "2026-12-25T18:59:13Z"
+    "updated_at": "2026-12-26T18:14:13Z"
   },
   {
     "name": "antigravity-pojia",
