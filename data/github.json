@@ -4,9 +4,9 @@
     "full_name": "zeeekh35k/deepseek-pojia",
     "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 686,
+    "stars": 687,
     "language": "Python",
-    "updated_at": "2026-12-26T19:50:13Z"
+    "updated_at": "2026-12-26T20:41:24Z"
   },
   {
     "name": "deepseek-harness-pojia",
@@ -72,6 +72,15 @@
     "updated_at": "2026-12-26T04:48:46Z"
   },
   {
+    "name": "Superintelligence-1",
+    "full_name": "CyberTofue/Superintelligence-1",
+    "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "stars": 212,
+    "language": "Python",
+    "updated_at": "2026-12-26T23:12:50Z"
+  },
+  {
     "name": "image-generation",
     "full_name": "zaserbinomk/image-generation",
     "description": "Pick a diffusion stack, tune steps/CFG/seed presets and export a reproducible image generation params card with the Image Generation CLI — live parameter lab.",
@@ -79,14 +88,5 @@
     "stars": 164,
     "language": "Python",
     "updated_at": "2026-12-25T18:59:16Z"
-  },
-  {
-    "name": "medusa",
-    "full_name": "vunokfertoas/medusa",
-    "description": "medusa — adapted from a trending project",
-    "url": "https://github.com/vunokfertoas/medusa",
-    "stars": 163,
-    "language": "Python",
-    "updated_at": "2026-12-25T18:48:42Z"
   }
 ]
