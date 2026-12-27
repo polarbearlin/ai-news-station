@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-27 15:06:03",
+  "generated_at": "2026-12-27 20:24:13",
   "news": [
     {
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News",
-      "time": "2026-12-24 12:27",
-      "score": 16,
-      "comments": 5
+      "time": "2026-12-27 13:29",
+      "score": 274,
+      "comments": 189
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "source": "Hacker News",
-      "time": "2026-12-27 09:16",
-      "score": 273,
-      "comments": 169
+      "time": "2026-12-27 19:18",
+      "score": 62,
+      "comments": 41
     }
   ]
 }
