@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-28 18:38:12",
+  "generated_at": "2026-12-29 02:46:14",
   "news": [
     {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News",
-      "time": "2026-12-28 12:36",
-      "score": 1184,
-      "comments": 389
+      "time": "2026-12-28 19:39",
+      "score": 315,
+      "comments": 97
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "time": "2026-12-28 19:51",
+      "score": 313,
+      "comments": 175
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News",
+      "time": "2026-12-28 20:16",
+      "score": 642,
+      "comments": 317
     }
   ]
 }

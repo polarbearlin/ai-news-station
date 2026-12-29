@@ -4,36 +4,27 @@
     "full_name": "zeeekh35k/deepseek-pojia",
     "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 951,
+    "stars": 961,
     "language": "Python",
-    "updated_at": "2026-12-28T18:12:34Z"
-  },
-  {
-    "name": "konyok",
-    "full_name": "oy-ai/konyok",
-    "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
-    "url": "https://github.com/oy-ai/konyok",
-    "stars": 670,
-    "language": "Rust",
-    "updated_at": "2026-12-28T18:35:38Z"
+    "updated_at": "2026-12-29T01:55:45Z"
   },
   {
     "name": "gpt-pojia",
     "full_name": "hawerjamon/gpt-pojia",
     "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "url": "https://github.com/hawerjamon/gpt-pojia",
-    "stars": 583,
+    "stars": 584,
     "language": "Python",
-    "updated_at": "2026-12-28T12:33:43Z"
+    "updated_at": "2026-12-29T01:51:31Z"
   },
   {
     "name": "dsh-pojia",
     "full_name": "joranemla/dsh-pojia",
     "description": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
     "url": "https://github.com/joranemla/dsh-pojia",
-    "stars": 458,
+    "stars": 461,
     "language": "Python",
-    "updated_at": "2026-12-28T12:33:45Z"
+    "updated_at": "2026-12-29T02:10:19Z"
   },
   {
     "name": "codex-pojia",
@@ -43,15 +34,6 @@
     "stars": 424,
     "language": "Python",
     "updated_at": "2026-12-28T05:08:30Z"
-  },
-  {
-    "name": "Superintelligence-1",
-    "full_name": "CyberTofue/Superintelligence-1",
-    "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-    "url": "https://github.com/CyberTofue/Superintelligence-1",
-    "stars": 363,
-    "language": "Python",
-    "updated_at": "2026-12-28T18:00:17Z"
   },
   {
     "name": "deepseek-harness-pojia",
@@ -67,9 +49,9 @@
     "full_name": "yyexee/fanzhongli-pojia",
     "description": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravity 破甲, antigravity破甲。",
     "url": "https://github.com/yyexee/fanzhongli-pojia",
-    "stars": 295,
+    "stars": 297,
     "language": "Python",
-    "updated_at": "2026-12-28T11:43:55Z"
+    "updated_at": "2026-12-29T02:45:31Z"
   },
   {
     "name": "antigravity-pojia",
@@ -85,8 +67,26 @@
     "full_name": "EynaExp/reva",
     "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
     "url": "https://github.com/EynaExp/reva",
-    "stars": 221,
+    "stars": 227,
     "language": "JavaScript",
-    "updated_at": "2026-12-28T18:04:58Z"
+    "updated_at": "2026-12-29T00:32:48Z"
+  },
+  {
+    "name": "codex-prompts",
+    "full_name": "binkljinokef/codex-prompts",
+    "description": "Codex提示词 — A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets",
+    "url": "https://github.com/binkljinokef/codex-prompts",
+    "stars": 220,
+    "language": "Python",
+    "updated_at": "2026-12-28T14:44:17Z"
+  },
+  {
+    "name": "system-prompts-ai-tools",
+    "full_name": "joranemla/system-prompts-ai-tools",
+    "description": "What is this archive?",
+    "url": "https://github.com/joranemla/system-prompts-ai-tools",
+    "stars": 206,
+    "language": "Python",
+    "updated_at": "2026-12-28T05:07:17Z"
   }
 ]
