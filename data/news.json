@@ -1,29 +1,37 @@
 {
-  "generated_at": "2026-12-29 02:46:14",
+  "generated_at": "2026-12-29 12:01:10",
   "news": [
     {
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News",
-      "time": "2026-12-28 19:39",
-      "score": 315,
-      "comments": 97
+      "time": "2026-12-29 11:37",
+      "score": 42,
+      "comments": 11
     },
     {
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
       "time": "2026-12-28 19:51",
-      "score": 313,
-      "comments": 175
+      "score": 688,
+      "comments": 315
     },
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News",
-      "time": "2026-12-28 20:16",
-      "score": 642,
-      "comments": 317
+      "time": "2026-12-28 19:39",
+      "score": 493,
+      "comments": 162
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News",
+      "time": "2026-12-29 11:12",
+      "score": 26,
+      "comments": 2
     }
   ]
 }
