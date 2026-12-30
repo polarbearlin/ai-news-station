@@ -1,4 +1,21 @@
 {
-  "generated_at": "2026-12-30 05:11:33",
-  "news": []
+  "generated_at": "2026-12-30 15:48:20",
+  "news": [
+    {
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "source": "Hacker News",
+      "time": "2026-12-27 20:21",
+      "score": 66,
+      "comments": 30
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "Hacker News",
+      "time": "2026-12-30 06:35",
+      "score": 218,
+      "comments": 73
+    }
+  ]
 }

@@ -4,9 +4,9 @@
     "full_name": "EynaExp/reva",
     "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
     "url": "https://github.com/EynaExp/reva",
-    "stars": 235,
+    "stars": 237,
     "language": "JavaScript",
-    "updated_at": "2026-12-30T04:05:14Z"
+    "updated_at": "2026-12-30T12:00:29Z"
   },
   {
     "name": "system-prompts-ai-tools",
@@ -18,6 +18,15 @@
     "updated_at": "2026-12-30T03:41:57Z"
   },
   {
+    "name": "Atelier-Canvas",
+    "full_name": "zhengxinlan1995-code/Atelier-Canvas",
+    "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
+    "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+    "stars": 139,
+    "language": "TypeScript",
+    "updated_at": "2026-12-30T15:06:00Z"
+  },
+  {
     "name": "clickup-full-bajaren",
     "full_name": "moysesinsan23/clickup-full-bajaren",
     "description": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
@@ -27,40 +36,49 @@
     "updated_at": "2026-12-29T10:10:37Z"
   },
   {
-    "name": "Atelier-Canvas",
-    "full_name": "zhengxinlan1995-code/Atelier-Canvas",
-    "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
-    "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-    "stars": 119,
-    "language": "TypeScript",
-    "updated_at": "2026-12-30T04:49:32Z"
-  },
-  {
     "name": "roblox-animation",
     "full_name": "Clara-Vale-Studio/roblox-animation",
     "description": "Recreated the viral Roblox animations entirely with code.",
     "url": "https://github.com/Clara-Vale-Studio/roblox-animation",
-    "stars": 50,
+    "stars": 51,
     "language": "TypeScript",
-    "updated_at": "2026-12-30T02:10:53Z"
+    "updated_at": "2026-12-30T09:08:39Z"
+  },
+  {
+    "name": "music-cover",
+    "full_name": "Naiteiy/music-cover",
+    "description": "MusicCover Studio — 本地 AI 翻唱工作台（Electron 桌面应用）：原唱分离、去混响/多人声、RVC 换声/训练/导入模型、Logic 风格混音与导出；全程本地处理，音频不上传云端。Local AI cover studio; audio stays on your device.",
+    "url": "https://github.com/Naiteiy/music-cover",
+    "stars": 41,
+    "language": "Python",
+    "updated_at": "2026-12-30T15:42:15Z"
   },
   {
     "name": "muninn",
     "full_name": "Muhammad-Iqbal-Latif/muninn",
     "description": "Muninn — 24/7 AI cybersecurity job scout with 30+ sources, SQLite memory, strict remote filtering, and Discord alerts",
     "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
-    "stars": 34,
+    "stars": 37,
     "language": "Python",
-    "updated_at": "2026-12-30T04:14:25Z"
+    "updated_at": "2026-12-30T13:41:53Z"
   },
   {
     "name": "happywan-director",
     "full_name": "lixiaoxiao9888-create/happywan-director",
     "description": "🎬 HappyWan Director V3.6 · 阿里 HappyWan 工业级纯分镜与视频提示词导演 Skill｜9:16 / 16:9 · 2–45s · 70 路 @图N/@视频N/@音频N · AI 可视大白话 × Blocking First × 实测防穿帮六铁律 × HW1~HW21 机检｜纯分镜出词（不写剧本/不出图/不剪辑）· Pure storyboard & prompt director for HappyWan.",
     "url": "https://github.com/lixiaoxiao9888-create/happywan-director",
-    "stars": 33,
+    "stars": 36,
     "language": "Python",
-    "updated_at": "2026-12-30T02:21:58Z"
+    "updated_at": "2026-12-30T14:20:48Z"
+  },
+  {
+    "name": "mugsun-boot",
+    "full_name": "mugsun/mugsun-boot",
+    "description": "Mugsun modular enterprise backend on JDK 21 + Spring Boot 4 + Jackson 3: multi-tenant RBAC, 6-dialect Flyway, AI, GIS, Analytics, Workflow & SM2/SM3/SM4 crypto / mugsun 平台 Spring Boot 4 模块化单体后端",
+    "url": "https://github.com/mugsun/mugsun-boot",
+    "stars": 30,
+    "language": "Java",
+    "updated_at": "2026-12-30T12:04:39Z"
   },
   {
     "name": "trato-fino",
@@ -70,23 +88,5 @@
     "stars": 27,
     "language": "JavaScript",
     "updated_at": "2026-12-29T23:15:09Z"
-  },
-  {
-    "name": "music-cover",
-    "full_name": "Naiteiy/music-cover",
-    "description": "MusicCover Studio — 本地 AI 翻唱工作台（Electron 桌面应用）：原唱分离、去混响/多人声、RVC 换声/训练/导入模型、Logic 风格混音与导出；全程本地处理，音频不上传云端。Local AI cover studio; audio stays on your device.",
-    "url": "https://github.com/Naiteiy/music-cover",
-    "stars": 26,
-    "language": "Python",
-    "updated_at": "2026-12-30T04:41:12Z"
-  },
-  {
-    "name": "peekide",
-    "full_name": "baymax-teams/peekide",
-    "description": "AI 负责写，你负责看一眼。看改动、跑服务、断点调试、顺手改两行的轻量 IDE，Windows / macOS / Linux。AI writes the code, you take a peek: a lightweight IDE to review changes, run, debug and commit.",
-    "url": "https://github.com/baymax-teams/peekide",
-    "stars": 23,
-    "language": "TypeScript",
-    "updated_at": "2026-12-29T08:00:43Z"
   }
 ]
