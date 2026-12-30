@@ -1,21 +1,37 @@
 {
-  "generated_at": "2026-12-30 15:48:20",
+  "generated_at": "2026-12-30 21:49:50",
   "news": [
     {
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
-      "time": "2026-12-27 20:21",
-      "score": 66,
-      "comments": 30
+      "time": "2026-12-30 16:50",
+      "score": 710,
+      "comments": 342
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
       "source": "Hacker News",
-      "time": "2026-12-30 06:35",
-      "score": 218,
-      "comments": 73
+      "time": "2026-12-30 16:38",
+      "score": 501,
+      "comments": 99
+    },
+    {
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "source": "Hacker News",
+      "time": "2026-12-30 19:16",
+      "score": 35,
+      "comments": 13
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News",
+      "time": "2026-12-30 18:09",
+      "score": 344,
+      "comments": 253
     }
   ]
 }
