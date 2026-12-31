@@ -1,37 +1,29 @@
 {
-  "generated_at": "2026-12-30 21:49:50",
+  "generated_at": "2026-12-31 05:14:55",
   "news": [
     {
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
       "time": "2026-12-30 16:50",
-      "score": 710,
-      "comments": 342
+      "score": 1026,
+      "comments": 477
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://www.jonathanlhuang.com/llms/",
       "source": "Hacker News",
       "time": "2026-12-30 16:38",
-      "score": 501,
-      "comments": 99
+      "score": 878,
+      "comments": 189
     },
     {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "Hacker News",
-      "time": "2026-12-30 19:16",
-      "score": 35,
-      "comments": 13
-    },
-    {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "time": "2026-12-30 18:09",
-      "score": 344,
-      "comments": 253
+      "time": "2026-12-31 01:14",
+      "score": 284,
+      "comments": 75
     }
   ]
 }

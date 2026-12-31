@@ -1,14 +1,5 @@
 [
   {
-    "name": "reva",
-    "full_name": "EynaExp/reva",
-    "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-    "url": "https://github.com/EynaExp/reva",
-    "stars": 238,
-    "language": "JavaScript",
-    "updated_at": "2026-12-30T17:22:45Z"
-  },
-  {
     "name": "system-prompts-ai-tools",
     "full_name": "joranemla/system-prompts-ai-tools",
     "description": "What is this archive?",
@@ -18,13 +9,22 @@
     "updated_at": "2026-12-30T03:41:57Z"
   },
   {
+    "name": "meet-callout-studio-video",
+    "full_name": "Callout-Studio/meet-callout-studio-video",
+    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+    "stars": 162,
+    "language": "TypeScript",
+    "updated_at": "2026-12-31T05:08:42Z"
+  },
+  {
     "name": "Atelier-Canvas",
     "full_name": "zhengxinlan1995-code/Atelier-Canvas",
     "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
     "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-    "stars": 140,
+    "stars": 150,
     "language": "TypeScript",
-    "updated_at": "2026-12-30T18:42:19Z"
+    "updated_at": "2026-12-31T05:14:27Z"
   },
   {
     "name": "clickup-full-bajaren",
@@ -36,15 +36,6 @@
     "updated_at": "2026-12-29T10:10:37Z"
   },
   {
-    "name": "meet-callout-studio-video",
-    "full_name": "Callout-Studio/meet-callout-studio-video",
-    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
-    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
-    "stars": 122,
-    "language": "TypeScript",
-    "updated_at": "2026-12-30T21:39:01Z"
-  },
-  {
     "name": "ai-voice-changer-latest",
     "full_name": "messaoud-pgr/ai-voice-changer-latest",
     "description": "AI Voice Changer portable audio toolkit for Windows. Local profiles, realtime voice pipelines and a minimal x64 dependency footprint.",
@@ -54,39 +45,48 @@
     "updated_at": "2026-12-30T16:48:57Z"
   },
   {
-    "name": "roblox-animation",
-    "full_name": "Clara-Vale-Studio/roblox-animation",
-    "description": "Recreated the viral Roblox animations entirely with code.",
-    "url": "https://github.com/Clara-Vale-Studio/roblox-animation",
-    "stars": 53,
-    "language": "TypeScript",
-    "updated_at": "2026-12-30T20:21:02Z"
-  },
-  {
     "name": "music-cover",
     "full_name": "Naiteiy/music-cover",
     "description": "MusicCover Studio — 本地 AI 翻唱工作台（Electron 桌面应用）：原唱分离、去混响/多人声、RVC 换声/训练/导入模型、Logic 风格混音与导出；全程本地处理，音频不上传云端。Local AI cover studio; audio stays on your device.",
     "url": "https://github.com/Naiteiy/music-cover",
-    "stars": 42,
+    "stars": 43,
     "language": "Python",
-    "updated_at": "2026-12-30T18:21:17Z"
+    "updated_at": "2026-12-31T02:27:44Z"
+  },
+  {
+    "name": "lodge",
+    "full_name": "lodge-data/lodge",
+    "description": "AI for the whole company. Open-source business-level infrastructure that people and AI agents build on.",
+    "url": "https://github.com/lodge-data/lodge",
+    "stars": 40,
+    "language": "Python",
+    "updated_at": "2026-12-31T04:29:27Z"
   },
   {
     "name": "happywan-director",
     "full_name": "lixiaoxiao9888-create/happywan-director",
     "description": "🎬 HappyWan Director V3.6 · 阿里 HappyWan 工业级纯分镜与视频提示词导演 Skill｜9:16 / 16:9 · 2–45s · 70 路 @图N/@视频N/@音频N · AI 可视大白话 × Blocking First × 实测防穿帮六铁律 × HW1~HW21 机检｜纯分镜出词（不写剧本/不出图/不剪辑）· Pure storyboard & prompt director for HappyWan.",
     "url": "https://github.com/lixiaoxiao9888-create/happywan-director",
-    "stars": 38,
+    "stars": 39,
     "language": "Python",
-    "updated_at": "2026-12-30T17:48:23Z"
+    "updated_at": "2026-12-30T23:15:04Z"
   },
   {
     "name": "muninn",
     "full_name": "Muhammad-Iqbal-Latif/muninn",
     "description": "Muninn — 24/7 AI cybersecurity job scout with 30+ sources, SQLite memory, strict remote filtering, and Discord alerts",
     "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
-    "stars": 37,
+    "stars": 38,
     "language": "Python",
-    "updated_at": "2026-12-30T13:41:53Z"
+    "updated_at": "2026-12-31T00:54:01Z"
+  },
+  {
+    "name": "chat-gpt-free-tokens",
+    "full_name": "Analogkrugrab/chat-gpt-free-tokens",
+    "description": "Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以零成本构建应用原型、测试提示词并进行大规模模型评估。",
+    "url": "https://github.com/Analogkrugrab/chat-gpt-free-tokens",
+    "stars": 37,
+    "language": "Rust",
+    "updated_at": "2026-12-31T02:36:40Z"
   }
 ]
