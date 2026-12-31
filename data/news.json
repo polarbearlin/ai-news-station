@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-12-31 16:00:30",
+  "generated_at": "2026-12-31 21:49:32",
   "news": [
     {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "Hacker News",
       "time": "2026-12-31 15:01",
-      "score": 252,
-      "comments": 96
+      "score": 1184,
+      "comments": 414
     },
     {
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
       "source": "Hacker News",
-      "time": "2026-12-30 14:51",
-      "score": 45,
-      "comments": 41
-    },
-    {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "source": "Hacker News",
-      "time": "2026-12-29 13:33",
-      "score": 19,
-      "comments": 5
+      "time": "2026-12-31 21:12",
+      "score": 33,
+      "comments": 11
     }
   ]
 }
