@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-31 05:14:55",
+  "generated_at": "2026-12-31 16:00:30",
   "news": [
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "Hacker News",
-      "time": "2026-12-30 16:50",
-      "score": 1026,
-      "comments": 477
+      "time": "2026-12-31 15:01",
+      "score": 252,
+      "comments": 96
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
       "source": "Hacker News",
-      "time": "2026-12-30 16:38",
-      "score": 878,
-      "comments": 189
+      "time": "2026-12-30 14:51",
+      "score": 45,
+      "comments": 41
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
       "source": "Hacker News",
-      "time": "2026-12-31 01:14",
-      "score": 284,
-      "comments": 75
+      "time": "2026-12-29 13:33",
+      "score": 19,
+      "comments": 5
     }
   ]
 }

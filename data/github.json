@@ -1,5 +1,14 @@
 [
   {
+    "name": "meet-callout-studio-video",
+    "full_name": "Callout-Studio/meet-callout-studio-video",
+    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+    "stars": 204,
+    "language": "TypeScript",
+    "updated_at": "2026-12-31T15:52:35Z"
+  },
+  {
     "name": "system-prompts-ai-tools",
     "full_name": "joranemla/system-prompts-ai-tools",
     "description": "What is this archive?",
@@ -9,22 +18,13 @@
     "updated_at": "2026-12-30T03:41:57Z"
   },
   {
-    "name": "meet-callout-studio-video",
-    "full_name": "Callout-Studio/meet-callout-studio-video",
-    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
-    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
-    "stars": 162,
-    "language": "TypeScript",
-    "updated_at": "2026-12-31T05:08:42Z"
-  },
-  {
     "name": "Atelier-Canvas",
     "full_name": "zhengxinlan1995-code/Atelier-Canvas",
     "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
     "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-    "stars": 150,
+    "stars": 169,
     "language": "TypeScript",
-    "updated_at": "2026-12-31T05:14:27Z"
+    "updated_at": "2026-12-31T15:11:14Z"
   },
   {
     "name": "clickup-full-bajaren",
@@ -34,6 +34,24 @@
     "stars": 133,
     "language": "HTML",
     "updated_at": "2026-12-29T10:10:37Z"
+  },
+  {
+    "name": "GroovaMusic",
+    "full_name": "inclusionAI/GroovaMusic",
+    "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+    "url": "https://github.com/inclusionAI/GroovaMusic",
+    "stars": 117,
+    "language": "Python",
+    "updated_at": "2026-12-31T15:53:37Z"
+  },
+  {
+    "name": "lodge",
+    "full_name": "lodge-data/lodge",
+    "description": "AI for the whole company. Open-source business-level infrastructure that people and AI agents build on.",
+    "url": "https://github.com/lodge-data/lodge",
+    "stars": 97,
+    "language": "Python",
+    "updated_at": "2026-12-31T15:57:56Z"
   },
   {
     "name": "ai-voice-changer-latest",
@@ -49,18 +67,18 @@
     "full_name": "Naiteiy/music-cover",
     "description": "MusicCover Studio — 本地 AI 翻唱工作台（Electron 桌面应用）：原唱分离、去混响/多人声、RVC 换声/训练/导入模型、Logic 风格混音与导出；全程本地处理，音频不上传云端。Local AI cover studio; audio stays on your device.",
     "url": "https://github.com/Naiteiy/music-cover",
-    "stars": 43,
+    "stars": 42,
     "language": "Python",
-    "updated_at": "2026-12-31T02:27:44Z"
+    "updated_at": "2026-12-31T09:01:59Z"
   },
   {
-    "name": "lodge",
-    "full_name": "lodge-data/lodge",
-    "description": "AI for the whole company. Open-source business-level infrastructure that people and AI agents build on.",
-    "url": "https://github.com/lodge-data/lodge",
+    "name": "muninn",
+    "full_name": "Muhammad-Iqbal-Latif/muninn",
+    "description": "Muninn — 24/7 AI cybersecurity job scout with 30+ sources, SQLite memory, strict remote filtering, and Discord alerts",
+    "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
     "stars": 40,
     "language": "Python",
-    "updated_at": "2026-12-31T04:29:27Z"
+    "updated_at": "2026-12-31T12:58:21Z"
   },
   {
     "name": "happywan-director",
@@ -70,23 +88,5 @@
     "stars": 39,
     "language": "Python",
     "updated_at": "2026-12-30T23:15:04Z"
-  },
-  {
-    "name": "muninn",
-    "full_name": "Muhammad-Iqbal-Latif/muninn",
-    "description": "Muninn — 24/7 AI cybersecurity job scout with 30+ sources, SQLite memory, strict remote filtering, and Discord alerts",
-    "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
-    "stars": 38,
-    "language": "Python",
-    "updated_at": "2026-12-31T00:54:01Z"
-  },
-  {
-    "name": "chat-gpt-free-tokens",
-    "full_name": "Analogkrugrab/chat-gpt-free-tokens",
-    "description": "Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以零成本构建应用原型、测试提示词并进行大规模模型评估。",
-    "url": "https://github.com/Analogkrugrab/chat-gpt-free-tokens",
-    "stars": 37,
-    "language": "Rust",
-    "updated_at": "2026-12-31T02:36:40Z"
   }
 ]
