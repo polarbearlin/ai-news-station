@@ -4,9 +4,9 @@
     "full_name": "Callout-Studio/meet-callout-studio-video",
     "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
     "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
-    "stars": 232,
+    "stars": 257,
     "language": "TypeScript",
-    "updated_at": "2027-01-01T04:15:54Z"
+    "updated_at": "2027-01-01T16:15:16Z"
   },
   {
     "name": "system-prompts-ai-tools",
@@ -22,18 +22,27 @@
     "full_name": "inclusionAI/GroovaMusic",
     "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
     "url": "https://github.com/inclusionAI/GroovaMusic",
-    "stars": 173,
+    "stars": 192,
     "language": "Python",
-    "updated_at": "2027-01-01T05:22:51Z"
+    "updated_at": "2027-01-01T14:05:36Z"
   },
   {
     "name": "Atelier-Canvas",
     "full_name": "zhengxinlan1995-code/Atelier-Canvas",
     "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
     "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-    "stars": 172,
+    "stars": 175,
     "language": "TypeScript",
-    "updated_at": "2027-01-01T04:32:31Z"
+    "updated_at": "2027-01-01T14:18:51Z"
+  },
+  {
+    "name": "ai-talking-head-reel-editor",
+    "full_name": "lutfur-rahman-build/ai-talking-head-reel-editor",
+    "description": "FREE AI talking head reel editor skill for Claude Code & AI agents — raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
+    "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+    "stars": 123,
+    "language": "Python",
+    "updated_at": "2027-01-01T16:19:11Z"
   },
   {
     "name": "ai-voice-changer-latest",
@@ -60,7 +69,7 @@
     "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
     "stars": 41,
     "language": "Python",
-    "updated_at": "2027-01-01T00:55:37Z"
+    "updated_at": "2027-01-01T08:09:07Z"
   },
   {
     "name": "chat-gpt-free-tokens",
@@ -72,21 +81,12 @@
     "updated_at": "2026-12-31T19:06:55Z"
   },
   {
-    "name": "coregold-cursor-ai-coding-card-opening-tutorial",
-    "full_name": "awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial",
-    "description": "用 Cursor、GitHub Copilot、Windsurf 写代码越来越香，但一旦开启高并发或接入按量 API 就容易账单失控。教你用 CoreGold 搭一套“编辑器会员卡 + API 保险丝卡”，安心写代码不踩雷。",
-    "url": "https://github.com/awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial",
-    "stars": 36,
-    "language": null,
-    "updated_at": "2026-12-31T10:52:16Z"
-  },
-  {
     "name": "blacktex",
     "full_name": "ohackercego/blacktex",
     "description": "Blacktex, an autonomous penetration testing agent based on Artex and Decepticom, designed for red teamers.",
     "url": "https://github.com/ohackercego/blacktex",
-    "stars": 35,
+    "stars": 37,
     "language": "Python",
-    "updated_at": "2027-01-01T00:23:34Z"
+    "updated_at": "2027-01-01T14:59:08Z"
   }
 ]

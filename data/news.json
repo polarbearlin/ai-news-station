@@ -1,13 +1,37 @@
 {
-  "generated_at": "2027-01-01 05:38:44",
+  "generated_at": "2027-01-01 16:24:14",
   "news": [
     {
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "source": "Hacker News",
-      "time": "2026-12-31 14:36",
-      "score": 37,
-      "comments": 8
+      "time": "2027-01-01 15:04",
+      "score": 108,
+      "comments": 32
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Hacker News",
+      "time": "2027-01-01 12:46",
+      "score": 429,
+      "comments": 85
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News",
+      "time": "2027-01-01 15:42",
+      "score": 45,
+      "comments": 20
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "source": "Hacker News",
+      "time": "2027-01-01 15:09",
+      "score": 34,
+      "comments": 7
     }
   ]
 }
