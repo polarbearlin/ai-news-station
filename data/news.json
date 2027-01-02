@@ -1,37 +1,21 @@
 {
-  "generated_at": "2027-01-01 16:24:14",
+  "generated_at": "2027-01-02 01:05:03",
   "news": [
     {
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
       "source": "Hacker News",
-      "time": "2027-01-01 15:04",
-      "score": 108,
-      "comments": 32
+      "time": "2027-01-01 20:54",
+      "score": 124,
+      "comments": 25
     },
     {
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "Hacker News",
       "time": "2027-01-01 12:46",
-      "score": 429,
-      "comments": 85
-    },
-    {
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "source": "Hacker News",
-      "time": "2027-01-01 15:42",
-      "score": 45,
-      "comments": 20
-    },
-    {
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "source": "Hacker News",
-      "time": "2027-01-01 15:09",
-      "score": 34,
-      "comments": 7
+      "score": 869,
+      "comments": 198
     }
   ]
 }
