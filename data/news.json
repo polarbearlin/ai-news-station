@@ -1,21 +1,13 @@
 {
-  "generated_at": "2027-01-02 01:05:03",
+  "generated_at": "2027-01-02 11:06:35",
   "news": [
     {
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "source": "Hacker News",
-      "time": "2027-01-01 20:54",
-      "score": 124,
-      "comments": 25
-    },
-    {
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "source": "Hacker News",
-      "time": "2027-01-01 12:46",
-      "score": 869,
-      "comments": 198
+      "time": "2027-01-02 01:14",
+      "score": 279,
+      "comments": 137
     }
   ]
 }

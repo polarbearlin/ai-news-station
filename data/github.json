@@ -1,39 +1,39 @@
 [
   {
+    "name": "ai-talking-head-reel-editor",
+    "full_name": "lutfur-rahman-build/ai-talking-head-reel-editor",
+    "description": "FREE AI talking head reel editor skill for Claude Code & AI agents — raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
+    "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+    "stars": 289,
+    "language": "Python",
+    "updated_at": "2027-01-02T11:05:25Z"
+  },
+  {
     "name": "meet-callout-studio-video",
     "full_name": "Callout-Studio/meet-callout-studio-video",
     "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
     "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
-    "stars": 270,
+    "stars": 278,
     "language": "TypeScript",
-    "updated_at": "2027-01-02T01:04:52Z"
+    "updated_at": "2027-01-02T10:55:15Z"
   },
   {
     "name": "GroovaMusic",
     "full_name": "inclusionAI/GroovaMusic",
     "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
     "url": "https://github.com/inclusionAI/GroovaMusic",
-    "stars": 207,
+    "stars": 259,
     "language": "Python",
-    "updated_at": "2027-01-02T00:36:34Z"
+    "updated_at": "2027-01-02T11:04:55Z"
   },
   {
     "name": "Atelier-Canvas",
     "full_name": "zhengxinlan1995-code/Atelier-Canvas",
     "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
     "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-    "stars": 177,
+    "stars": 186,
     "language": "TypeScript",
-    "updated_at": "2027-01-01T20:32:50Z"
-  },
-  {
-    "name": "ai-talking-head-reel-editor",
-    "full_name": "lutfur-rahman-build/ai-talking-head-reel-editor",
-    "description": "FREE AI talking head reel editor skill for Claude Code & AI agents — raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
-    "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
-    "stars": 175,
-    "language": "Python",
-    "updated_at": "2027-01-02T00:52:11Z"
+    "updated_at": "2027-01-02T10:24:17Z"
   },
   {
     "name": "ai-voice-changer-latest",
@@ -45,6 +45,15 @@
     "updated_at": "2026-12-30T16:48:57Z"
   },
   {
+    "name": "muninn",
+    "full_name": "Muhammad-Iqbal-Latif/muninn",
+    "description": "Muninn — 24/7 AI cybersecurity job scout with 30+ sources, SQLite memory, strict remote filtering, and Discord alerts",
+    "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
+    "stars": 42,
+    "language": "Python",
+    "updated_at": "2027-01-02T02:33:08Z"
+  },
+  {
     "name": "music-cover",
     "full_name": "Naiteiy/music-cover",
     "description": "MusicCover Studio — 本地 AI 翻唱工作台（Electron 桌面应用）：原唱分离、去混响/多人声、RVC 换声/训练/导入模型、Logic 风格混音与导出；全程本地处理，音频不上传云端。Local AI cover studio; audio stays on your device.",
@@ -52,15 +61,6 @@
     "stars": 42,
     "language": "Python",
     "updated_at": "2026-12-31T09:01:59Z"
-  },
-  {
-    "name": "muninn",
-    "full_name": "Muhammad-Iqbal-Latif/muninn",
-    "description": "Muninn — 24/7 AI cybersecurity job scout with 30+ sources, SQLite memory, strict remote filtering, and Discord alerts",
-    "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
-    "stars": 41,
-    "language": "Python",
-    "updated_at": "2027-01-01T08:09:07Z"
   },
   {
     "name": "chat-gpt-free-tokens",
@@ -72,6 +72,15 @@
     "updated_at": "2026-12-31T19:06:55Z"
   },
   {
+    "name": "ai-agent-tool-calling",
+    "full_name": "operativegascalm/ai-agent-tool-calling",
+    "description": "Deterministic Tool Use & Function Calling across Claude, OpenAI & Gemini — production Agent Skills (ai, claude, openai, gemini, llm) with zero-dependency Node.js workspace baseline diagnostics.",
+    "url": "https://github.com/operativegascalm/ai-agent-tool-calling",
+    "stars": 36,
+    "language": "JavaScript",
+    "updated_at": "2027-01-02T06:32:45Z"
+  },
+  {
     "name": "coregold-cursor-ai-coding-card-opening-tutorial",
     "full_name": "awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial",
     "description": "用 Cursor、GitHub Copilot、Windsurf 写代码越来越香，但一旦开启高并发或接入按量 API 就容易账单失控。教你用 CoreGold 搭一套“编辑器会员卡 + API 保险丝卡”，安心写代码不踩雷。",
@@ -79,14 +88,5 @@
     "stars": 36,
     "language": null,
     "updated_at": "2026-12-31T10:52:16Z"
-  },
-  {
-    "name": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
-    "full_name": "nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide",
-    "description": "把 OpenAI API 或 Anthropic API 接进自己的小程序、脚本或自动化工作流，最怕代码出 Bug 一夜烧光预算？这篇纯干货教程教你用 CoreGold 预付虚拟卡做最硬的物理级支出锁。",
-    "url": "https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide",
-    "stars": 34,
-    "language": null,
-    "updated_at": "2026-12-31T10:51:33Z"
   }
 ]
